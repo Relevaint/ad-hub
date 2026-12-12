@@ -6,6 +6,22 @@ Every session ends by updating this file, committing, and pushing. Not committed
 
 ## Last Session
 
+- **When:** 2026-12-12, instruction cleanup.
+- **Operator:** Clay. The session was started from his master thread and the platform account matches `people/clay.md`; he had not yet replied in this thread when the PR was opened.
+- **Platform:** Claude Code (remote). Branch `clay/cleanup-dead-refs-and-caps`.
+- **Request:** The ad hub's part of the cleanup that followed the 2026-12-11 audit of the instruction files.
+- **What changed.**
+  - Skill descriptions: not in this PR. Another session started from the same master thread had already opened PR #57 (branch `clay/instruction-cleanup`), which shortens the five long descriptions and keeps the generated pointer descriptions under 500 characters. This session found that after drafting its own versions, dropped them, and left #57 alone.
+  - Dead reference: `AGENTS.md` 2.4 named `.github/workflows/`, which does not exist. The line now says there are no workflow files. Every other in-repo path named by `AGENTS.md`, the README, the skills and the system files resolves.
+  - Shouting: four emphasis words in `source-notes/ben-heath-ads-academy-review.md` and one in `CONVENTIONS.md` section 1 are now lower case. Status labels and platform values (`NOT YET SEEN`, `MODEL KNOWLEDGE`, `LIVE`, `PAUSED`, `BLANK`) are left alone.
+  - One dated lesson moved out of `AGENTS.md` 2.14: the Ad Library browser detail already sat in full in `meta-system/references/ad-library.md`, "Reaching it"; 2.14 now points there.
+- **Not changed, on instruction:** the staged-work contract and the "Get the work order for the output before starting" line in the nine skills. Whether to trim that is with Clay.
+- **Found, not acted on:** the other dated notes in `AGENTS.md` (2.4 platform note, 2.5 Supabase gotcha, 2.11 "Run through", the rest of 2.14, 2.16) are about the repo or the build, not one skill, so they stay. `AGENTS.md` is still about 5,860 words; getting it meaningfully shorter needs Clay to decide what in 2.5, 2.15 and 2.16 can go.
+- **Gate:** `npm test` passes (35 of 35); the continuity check passes. Regression cases not rerun with a fresh agent.
+- **Next:** Clay sees the before and after for each description in PR #57 and says whether both PRs merge. The two PRs touch different files. The rest is unchanged from the blocks below.
+
+## Previous session: 2026-11-24, operator rules
+
 - **When:** 2026-11-24, operator rules.
 - **Operator:** Clay.
 - **Platform:** Claude Code (remote), started from his master thread. Branch `clay/operating-frame-and-shot-rules`.
