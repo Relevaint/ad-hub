@@ -1,6 +1,6 @@
 ---
 name: ad-launch
-description: Puts approved ads live, and nothing else. Checks spend authority and every live gate, validates, creates campaigns, ad sets and ads paused and named by ad ID with the ID on the link, shows previews, records the approval in the approvals log in the approver's words before anything is activated, activates only what was approved, and logs every change with its undo. With no tool connected, or any gate open, it stops at the exact change list and says so. Use when a batch is creative-ready and approved, or when someone asks to launch, turn on or go live.
+description: Puts approved ads live, and nothing else. Checks spend authority and every live gate, creates campaigns, ad sets and ads paused and named by ad ID, shows previews, records the approval in the approver's words before anything is activated, activates only what was approved, and logs every change with its undo. With no tool connected, or any gate open, it stops at the exact change list. Use when a batch is creative-ready and approved, or someone asks to launch, turn on or go live.
 when_to_use:
   - launch the batch
   - put them live

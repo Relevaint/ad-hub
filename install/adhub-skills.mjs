@@ -22,6 +22,8 @@ import { fileURLToPath } from "node:url";
 import { parseArgs, UsageError, loadSkills, run, isMain } from "../core/_system/scripts/lib.mjs";
 
 const PREFIX = "adhub-";
+const DESC_MAX = 480;
+const HUB_NOTE = "Ad-Hub skill; this repo is the business workspace. If Marketing-Hub is also installed here, say which hub you used and why.";
 
 // The work orders a skill owns, from the hub's map. A hub with no map yields none and
 // the pointer simply leaves the step out.
@@ -36,8 +38,23 @@ function workOrders(hub, skill) {
 function pointer(skill, hubRef, owned = []) {
   const p = (rel) => path.posix.join(hubRef, rel);
   const sentence = (t) => (/[.!?]$/.test(t.trim()) ? t.trim() : `${t.trim()}.`);
-  const desc = [skill.description && sentence(skill.description), skill.whenToUse && sentence(`Use when: ${skill.whenToUse}`)]
-    .filter(Boolean).join(" ").replace(/\s+/g, " ").replace(/"/g, "'").slice(0, 900);
+  // The description is listed in every session of the business repo, so the whole line
+  // stays under 500 characters (the skills format refuses more than 1,024): what the
+  // skill does (first sentence), then as many whole trigger phrases as fit.
+  const clean = (s) => (s || "").replace(/\s+/g, " ").replace(/"/g, "'").trim();
+  let what = sentence(clean(skill.description) || skill.name);
+  const stop = what.search(/\.\s/);
+  if (stop > -1) what = what.slice(0, stop + 1);
+  if (what.length > 200) what = `${what.slice(0, 197).replace(/[\s,;:-]+\S*$/, "")}...`;
+  const room = DESC_MAX - what.length - HUB_NOTE.length - 2;
+  const kept = [];
+  const raw = skill.fm && skill.fm.when_to_use;
+  const phrases = Array.isArray(raw) ? raw.map(clean) : clean(skill.whenToUse).replace(/[.!?]$/, "").split(/,\s*/);
+  for (const phrase of phrases.filter(Boolean)) {
+    if (" Use when: ".length + [...kept, phrase].join(", ").length + 1 > room) break;
+    kept.push(phrase);
+  }
+  const desc = [what, kept.length ? `Use when: ${kept.join(", ")}.` : ""].filter(Boolean).join(" ");
   const live = skill.live === "act" || skill.live === "prepare"
     ? `4. Before anything reaches an ad account, read \`${p("core/_system/spend-authority.md")}\` and this
    repo's \`ads/authority.md\`. No authority file means read-only. Record any approval the
@@ -58,7 +75,7 @@ function pointer(skill, hubRef, owned = []) {
   const n = (live ? 5 : 4) + k;
   return `---
 name: ${PREFIX}${skill.name}
-description: "${desc} Ad-Hub skill; this repo is the business workspace. If Marketing-Hub is also installed here, say which hub you used and why."
+description: "${desc} ${HUB_NOTE}"
 ---
 
 # ${skill.name} (Ad-Hub)

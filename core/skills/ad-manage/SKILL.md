@@ -1,6 +1,6 @@
 ---
 name: ad-manage
-description: Keeps spend safe and performance improving without over-tinkering. A daily watch that looks for emergencies only and otherwise changes nothing, and a scheduled session that makes every change in one batch under the offer's rulebook, at the confidence bar, inside the budget band and the level the business set, logging each change with its undo and keeping a last known good to roll back to. Use for the daily check, for a scheduled action session, when someone asks to pause, kill, scale or move budget, or when the business signals an emergency such as being at capacity.
+description: Keeps spend safe and performance improving without over-tinkering. A daily watch that looks for emergencies only and otherwise changes nothing, and a scheduled session that makes every change in one batch under the offer's rulebook, inside the budget band and level the business set, logging each change with its undo. Use for the daily check, a scheduled action session, a request to pause, kill, scale or move budget, or a business emergency such as being at capacity.
 when_to_use:
   - run today's check on the ads
   - kill the ads that are not working

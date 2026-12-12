@@ -1,6 +1,6 @@
 ---
 name: ad-review
-description: Says what the results mean and writes what was learned. Reads results by ad ID from the platform and from the offer's own result source, kept apart, judges on the deciding metric against break-even with the small numbers handled honestly, uses hook rate, click rate and landing views only to explain, rolls results up by tag, writes the weekly creative report and the hit rate, hands do more, do less and experiment to ad-strategy, notes outside events before blaming a change, and writes a learning only with a sample size and a source. Use when someone asks how the ads are doing, which is winning or whether they are failing, and for the scheduled review.
+description: Says what the results mean and writes what was learned. Reads results by ad ID from the platform and the offer's own result source, kept apart; judges on the deciding metric against break-even, handling small numbers honestly; uses hook rate, click rate and landing views only to explain; writes the weekly creative report; hands next moves to ad-strategy; writes a learning only with a sample size and a source. Use when someone asks how the ads are doing, and for the scheduled review.
 when_to_use:
   - how are the ads doing
   - which ad is winning
