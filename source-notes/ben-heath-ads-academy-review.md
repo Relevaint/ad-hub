@@ -60,7 +60,7 @@ Terse working notes, in our own words, by module and lesson number.
 
 ### 06 Funnels
 - 6.1 Direct to Offer = default: one Sales/Leads campaign straight to the offer. Low AOV (<~$100) has no other viable option. High value: change the ask (free quote, call booking), not the structure. Multi-step linear funnels mostly dead.
-- 6.2 Lead Magnet First: for higher AOV (high hundreds+), expertise-led, bespoke/quiz. Magnet solves ONE specific problem. Separate campaign from Direct to Offer (different optimisation); one campaign per magnet; can run both in parallel.
+- 6.2 Lead Magnet First: for higher AOV (high hundreds+), expertise-led, bespoke/quiz. Magnet solves one specific problem. Separate campaign from Direct to Offer (different optimisation); one campaign per magnet; can run both in parallel.
 - 6.3 Omnipresent Content (specific recipe, PLAY): Awareness objective; 14 ad sets x 1 ad each; frequency CAP 1 per 7 days; same warm audience on all; ~$1/day per ad set; 4 buckets (Value, Demonstration, Testimonial, CTA); run 3+ months; judge by engagement not conversions. For high-ticket expertise businesses in crowded markets. Used less post-Andromeda.
 
 ### 07 Offers
@@ -82,7 +82,7 @@ Terse working notes, in our own words, by module and lesson number.
 
 ### 10 Conversion Locations
 - 10.1 Where the conversion happens: Website, Instant Forms, Messaging (Messenger/IG DM/WhatsApp), call, app. Depends on business type + geography. No universal answer -> test.
-- 10.2 Landing pages: dearer clicks, better lead quality, builds brand. Structure: header nav (not a dead end), repeated CTAs but ONE simple next step, credibility headline on outcome, say who you serve, PROOF > features (biggest single fix = more evidence), lean on personal brand. Polish matters less than elements.
+- 10.2 Landing pages: dearer clicks, better lead quality, builds brand. Structure: header nav (not a dead end), repeated CTAs but one simple next step, credibility headline on outcome, say who you serve, PROOF > features (biggest single fix = more evidence), lean on personal brand. Polish matters less than elements.
 - 10.3 Instant Forms: Leads objective; if Website+Forms both on, Meta sends most to Forms. Types: More Volume (start) / Higher Intent (only if quality issue) / phone OTP (last resort) / Rich Creative (rarely). Flexible Form Delivery on. Phone REQUIRED. Extra questions only if needed. Conditional logic to pre-qualify (trains Meta on qualified leads). End pages E1 (qualified) / E2 (not). Consider turning off multi-advertiser ads.
 - 10.4 Message funnels: availability/behaviour varies by market (WhatsApp conversation optimisation not available in UK/parts of EU -> becomes link clicks = avoid). Start with "Start Conversations" (human) to learn real questions/objections, THEN automate.
 - 10.5 Choose: volume/cheap -> Instant Forms; quality/brand -> landing page; message funnels live or die on execution. Judge on REVENUE not cost per lead. Follow-up speed is a bigger lever than funnel choice (24h -> <1 min tripled results in one case).
@@ -138,7 +138,7 @@ Terse working notes, in our own words, by module and lesson number.
 - 18.1 Expect CPA up / ROAS down as budget grows (best prospects first). Under ~$100/day doubling barely moves numbers. Trade-off scale vs profit. Room comes from unit economics + better creative.
 - 18.2 AUTOMATED RULES: scale-up = +3%/day (percentage, once daily, optional max cap) when North Star beats a threshold well inside break-even (e.g. break-even 100 -> scale under 60); min 8,000 lifetime impressions; lookback ~7 days (not default months). Scale-down = -3%/day when worse than a higher threshold (e.g. 80), with a floor. => three zones: up / hold / down.
 - 18.3 MANUAL: bigger, rarer steps; % shrinks as budget grows (100>200>300>450>600>800>1000>1250>1500>1750>2000); hold ~7 days each; if results worsen hold (or revert) until back with headroom. Break rules for live sale/launch/peak, or capacity/stock limits.
-- 18.4 Mistakes: horizontal scaling (duplicating campaigns) fragments data; scaling too often (stuck in learning); NOT scaling a winner (opportunity cost is the bigger risk).
+- 18.4 Mistakes: horizontal scaling (duplicating campaigns) fragments data; scaling too often (stuck in learning); not scaling a winner (opportunity cost is the bigger risk).
 
 ### 19 Testing
 - 19.1 Testing share of budget: 10–20% when results strong, up to 100% when poor; typical 20–30%. Testing drags short-term results; worth it (finds better ads, fatigue pipeline).
@@ -151,7 +151,7 @@ Terse working notes, in our own words, by module and lesson number.
 - 20.1 Advertising Settings > Social Information: combine likes/reactions across similar ads = bigger visible social proof.
 - 20.2 Define Engaged Audience (non-buyers: site visitors, email list) + Existing Customers (buyers); Breakdown > Audience Segment; expect cheaper results from engaged/existing, most spend on new.
 - 20.3 Attribution: 1-day click, 7-day click, 1-day engaged-view, 1-day view. KEEP 7-day click (1-day click loses ~half of conversions). View-through has real value; trim only if clearly over-reporting.
-- 20.4 Instant Form conditional logic: unqualified answers go to a separate end page and are NOT counted as leads -> Meta learns only from qualified leads.
+- 20.4 Instant Form conditional logic: unqualified answers go to a separate end page and are not counted as leads -> Meta learns only from qualified leads.
 
 ### 21 Andromeda
 - 21.1 Andromeda = ad retrieval system matching individual ads to individuals; explains consolidation + volume + specific messaging. Fragmented accounts got hurt.

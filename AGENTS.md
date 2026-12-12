@@ -106,7 +106,7 @@ Checked against the repository on 2026-10-19.
 
 - **Content:** Markdown instructions plus a small owner-authorized generated-image teaching gallery under `core/skills/ad-creative/references/composition-examples/`. Rules, references, source reviews and the plays library are `.md` files. Skills are `SKILL.md` files with YAML frontmatter under `core/skills/<name>/`; all nine were built on 2026-10-19 and 2026-10-20. The Meta layer's skill is `meta-system/SKILL.md` (built 2026-10-20), loaded by the core skills, with its action map and defaults as dated references.
 - **Code:** Node, standard library only, no packages (Clay, 2026-10-10). Helper scripts in `core/_system/scripts/` (context loader, freshness checker, router and skill check, and the work-order tool that prints an output's layers and checks a layer record), tested with Node's built-in test runner. `package.json` exists only to name the test command; there is no lockfile and nothing to install. Node 20 or later. Keep new scripts dependency-free unless Clay approves a package.
-- **CI:** none. No `.github/workflows/` yet.
+- **CI:** none. The repo has no workflow files, so the gate runs only when an agent runs `npm test`.
 - **Installer:** `install/adhub-skills.mjs` (pointer generator) and `install/session-start.sh` (hook for business repos), same style, covered by `npm test`.
 - **Seen on Claude Code (remote), 2026-10-05:** Node 22.22.0 and Python 3.11.15 installed. That describes the platform, not a project requirement.
 
@@ -256,7 +256,7 @@ ad-hub/
 - 2026-10-05: The repo was created with a `CLAUDE.MD` file (upper-case extension). It was replaced by `CLAUDE.md`. Do not re-add the upper-case name: on Mac and Windows the two names are the same file and the checkout breaks.
 - 2026-10-05: The starter arrived with its own `AGENTS.md`, a build handoff. Its content now lives in 2.16 (decisions, how to build, owner answers) and in `HANDOFF.md` (current state). Where `README.md` calls AGENTS.md the handoff, it means this file.
 - 2026-10-05: The clay-config hook template refreshes Marketing-Hub pointers. That block was removed from `.claude/hooks/session-start.sh` here on purpose (2.15). Do not restore it when syncing the hook with the template.
-- 2026-10-05: Plain web requests to Meta's Ad Library get a bot challenge instead of the page. Competitor research that depends on it needs a real browser; see the capability notes in `HANDOFF.md` for whether the platform has one that works. 2026-10-19: a headless browser through the session proxy does render keyword searches and single-ad pages (not the per-advertiser view, not video), and one search in three returns empty until retried.
+- Meta's Ad Library needs a real browser. The dated detail (what renders, what does not, how often a search needs a retry) lives in `meta-system/references/ad-library.md`, "Reaching it", which `competitor-ads` loads. Moved there 2026-12-12.
 
 ### 2.15 Marketing work and Marketing-Hub
 

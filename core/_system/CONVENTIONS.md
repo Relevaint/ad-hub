@@ -10,7 +10,7 @@ think of. Two classes of rule, kept apart in the wording:
 
 - **Hard rules (few).** Truth of claims, data-quality labels, write ownership, spend
   authority, validate-and-pause before anything goes live, a log for every live change.
-  MUST and never are reserved for these.
+  "Must" and "never" are reserved for these.
 - **Defaults (everything else).** Methods, sequences, thresholds, cadences. Written as
   "default" or "start here". An agent may take a better path and says why in one line.
   Deviating silently is the only wrong way to deviate.
