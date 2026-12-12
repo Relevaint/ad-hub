@@ -1,6 +1,6 @@
 ---
 name: ad-setup
-description: Makes the account able to measure the offer's real result and prepares the structure to run it. Chooses the signal to send back from the offer's funnel type, verifies tracking in browser and server, requires a test of the real result to be seen arriving on the platform before anything goes live, declares the restricted category, and records the settings baseline and the exact change list without creating anything itself. Use when tracking needs checking, when the question is which result to send back, or before a first launch on an offer.
+description: Makes the account able to measure the offer's real result and prepares the structure to run it. Chooses the signal to send back, verifies tracking in browser and server, requires a test of the real result to be seen arriving before anything goes live, declares the restricted category, and records the settings baseline and exact change list without creating anything itself. Use when tracking needs checking, when choosing which result to send back, or before a first launch on an offer.
 when_to_use:
   - make sure we can tell which ads make sales
   - which result should we send back to the ad platform

@@ -1,6 +1,6 @@
 ---
 name: meta
-description: Carries a core skill's decision out on Meta (Facebook and Instagram ads) through Meta's official connector or command-line tool, and says which steps a person must do in Ads Manager. Maps every account action the core skills ask for to the exact call with its verification status, keeps the safety order on this platform (confirm the account, create paused, money in cents, validate, preview, record the approval, activate, log), and records what each real run taught it so the map grows. Loaded by a core skill when the business runs on Meta; on its own it answers what the agent can and cannot do in the account.
+description: Carries a core skill's decision out on Meta (Facebook and Instagram ads) through Meta's official connector or command-line tool, and says which steps a person must do in Ads Manager. Maps each account action to the exact call with its verification status, keeps the safety order (confirm the account, create paused, money in cents, validate, preview, record the approval, activate, log), and records what each real run taught it. Loaded by a core skill when the business runs on Meta.
 when_to_use:
   - loaded by ad-setup, ad-launch, ad-manage and ad-review for a business on Meta
   - what can you do in our ad account yourself
