@@ -51,17 +51,14 @@ Defaults, from the static-ads, hooks and course reviews:
 - Reframe a price against a familiar spend only with the real price.
 - One small, friendly next step for calls and consultations; a specific action for
   everything else, never a vague "learn more".
-- A striking phrase from a real, cleared review beats anything written here.
+- A striking phrase from a real review beats anything written here.
 
 Length is a placement fact: the platform layer holds the fields and their visible
 limits. Write to them.
 
 ## Using the buyers' words
 
-Lines from `research/voc.md` are the richest material there is. Quote them exactly and
-cite the ID in the brief. A public, cleared review may appear as a testimonial with its
-source. A private line (an email, a call note) shapes the language and never appears as
-a quote in the ad until the business clears it in the proof table.
+Lines from `research/voc.md` are the richest material there is. Cite the ID in the brief.
 
 ## Marked blanks
 

@@ -4,7 +4,7 @@ This is the canonical instruction file for this repository. Every agent and ever
 
 Claude Code reads `CLAUDE.md`, which contains a single line pointing at this file. Codex reads `AGENTS.md` natively. Perplexity Computer and anything else should be pointed here directly. There is one set of rules, in one place, so a rule learned on one platform is not lost when the work moves to another.
 
-**Asked to produce something for a business?** Research, a plan, concepts, copy, a finished ad, tracking, a launch, a watch or a review: you are using the hub, not building it. Find the work order for that output first: `node core/_system/scripts/workorder.mjs --for "<the request>"`, or open [work-orders/README.md](work-orders/README.md). It names the owning skill, every file to load and the layers to build and check, in order. Work one layer at a time, opening each with `--layer` as it is reached, write the layer record, and report only the state the record supports ([core/_system/staged-work.md](core/_system/staged-work.md), section 2.17). An unclear or multi-step request starts with `start-here`. Business facts and outputs go in the business repo, never here. The rest of this file is for working on the hub itself.
+**Asked to produce something for a business?** Research, a plan, concepts, copy, a finished ad, tracking, a launch, a watch or a review: you are using the hub, not building it. Find the work order for that output first: `node core/_system/scripts/workorder.mjs --for "<the request>"`, or open [work-orders/README.md](work-orders/README.md). It names the owning skill, what to read now, what waits for its layer, and the layers to build and check, in order. Work one layer at a time, opening each with `--layer` as it is reached, write the layer record, and report only the state the record supports ([core/_system/staged-work.md](core/_system/staged-work.md), section 2.17). An unclear or multi-step request starts with `start-here`. Business facts and outputs go in the business repo, never here. The rest of this file is for working on the hub itself.
 
 Section 1 is universal doctrine and is shared verbatim across projects. Do not edit it here. Section 2 is specific to this repository.
 
@@ -242,11 +242,11 @@ ad-hub/
 ├── people/clay.md       operator profile
 ├── .claude/             Claude Code settings and the session-start hook
 ├── core/
-│   ├── _system/         CONVENTIONS.md, memory-contract.md, spend-authority.md (drafts), staged-work.md (the layered build-and-check contract), work-orders.json (the output map), schemas/, scripts/ (helper scripts and their tests), regression/ (five synthetic test businesses)
+│   ├── _system/         CONVENTIONS.md, memory-contract.md, spend-authority.md (drafts), staged-work.md (the layered build-and-check contract), change-recheck.md (what to do when a fact changes after work passed), work-orders.json (the output map), schemas/, scripts/ (helper scripts and their tests), regression/ (five synthetic test businesses)
 │   ├── skills/          one folder per skill, all nine built; ad-strategy/references/plays.md is the plays library
 │   └── automations/     README.md only; routines not built
 ├── meta-system/         Meta layer: SKILL.md (the platform skill), README.md, dated references/ (action-map, defaults, platform-tools, result-signals, ad-library, placements, policy-notes, events-and-matching, reporting)
-├── work-orders/         one generated page per output: what to load and the layers to build and check; README.md is the index. Edit core/_system/work-orders.json, not these
+├── work-orders/         one generated page per output: what to read and when, and the layers to build and check; README.md is the index. Edit core/_system/work-orders.json, not these
 ├── install/             adhub-skills.mjs (pointer generator), session-start.sh (hook for business repos), README.md (the four install steps)
 └── source-notes/        written reviews of outside sources, conflicts.md, index in README.md
 ```
@@ -352,8 +352,9 @@ The Marketing-Hub location was also left blank in that message. Section 2.15 now
 
 Owner requirement (Clay, 2026-11-15): an agent finds the output asked for, is told which skill owns it and what to read, and builds it one layer at a time with a check after each, so steps are not skipped. The skills' own method is the authority; the map points at it and adds no rule of its own (Clay, 2026-11-17).
 
-- **The contract:** `core/_system/staged-work.md`. Find the work order, load what it lists, open each layer with `--layer` as it is reached, build it and check it from something actually looked at, repair at the source, check the whole, report only the state the checks support.
+- **The contract:** `core/_system/staged-work.md`. Find the work order, read what it lists under "Read now", open each layer with `--layer` as it is reached (it prints the reference sections that layer needs), build it and check it from something actually looked at, repair at the source, check the whole, report only the state the checks support.
 - **The map:** `core/_system/work-orders.json`, one entry per output with its layers in order. Each layer points at its method in the owner skill; the method is never copied into the map. `work-orders/` is generated from it.
+- **What is read when (Clay, 2026-12-29):** the owner skill and the shared system files up front; a skill reference section by section, at the layer that names it. A section no layer names is not read by that job, so a new reference section gets a pointer in the same PR (`core/_system/CONVENTIONS.md`, "Changing the work-order map").
 - **The record:** a compact layer record (one row per layer: verdict, what was looked at, fix), in the file the output writes or as one line in the reply. `workorder.mjs --record` checks it.
 - **When a skill changes, the map changes in the same PR:** a renamed heading is renamed where a layer points at it. `npm test` fails otherwise.
 - Tested structure is not tested performance. A complete layer record shows no layer was skipped. It does not show the ad will win.

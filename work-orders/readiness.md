@@ -8,14 +8,14 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** not reached
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/start-here/SKILL.md](../core/skills/start-here/SKILL.md)
 2. [core/_system/memory-contract.md](../core/_system/memory-contract.md)
 
-Also, when it applies:
+## Read only when it applies
 
 - recording a new offer, or the readiness check finds gaps: [core/skills/start-here/references/intake.md](../core/skills/start-here/references/intake.md)
 - writing or extending an offer file: [core/_system/schemas/offer.md](../core/_system/schemas/offer.md)

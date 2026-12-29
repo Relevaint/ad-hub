@@ -41,8 +41,7 @@ Data: LIVE (n sources)
   paraphrased goes inside quotation marks.
 - No reviewer names, handles or identifying details. The link is the attribution.
 - A line from the business's own private material (emails, call notes) names the repo
-  file and is marked `held by business` in Signals. It is research language; it may be
-  used in an ad only once the business clears it in the offer's proof table.
+  file and is marked `held by business` in Signals.
 - Category research for a business with no customers yet: say so in the data label
   line, for example `Data: LIVE (6 sources), category research, not this business's
   customers`.

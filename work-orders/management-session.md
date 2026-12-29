@@ -8,16 +8,21 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** changes under the level, the rulebook and the band; most changes need an approval
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-manage/SKILL.md](../core/skills/ad-manage/SKILL.md)
-2. [core/skills/ad-manage/references/watch-and-sessions.md](../core/skills/ad-manage/references/watch-and-sessions.md)
-3. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
-4. [core/_system/schemas/change-entry.md](../core/_system/schemas/change-entry.md)
+2. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
+3. [core/_system/schemas/change-entry.md](../core/_system/schemas/change-entry.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-manage/references/watch-and-sessions.md](../core/skills/ad-manage/references/watch-and-sessions.md)
+
+## Read only when it applies
 
 - the business runs on Meta, before any account read or change: [meta-system/SKILL.md](../meta-system/SKILL.md)
 
@@ -79,7 +84,7 @@ Also, when it applies:
 ### 7. Carry out, log and record (`log`)
 
 - **Build:** Each change carried out and confirmed, one entry each with its undo; ledger rows moved; the last known good written.
-- **Method:** [ad-manage/SKILL.md, "session scheduled"](../core/skills/ad-manage/SKILL.md#session-scheduled); [ad-manage/references/watch-and-sessions.md, "when no tool is connected"](../core/skills/ad-manage/references/watch-and-sessions.md#when-no-tool-is-connected)
+- **Method:** [ad-manage/SKILL.md, "session scheduled"](../core/skills/ad-manage/SKILL.md#session-scheduled); [ad-manage/references/watch-and-sessions.md, "when no tool is connected"](../core/skills/ad-manage/references/watch-and-sessions.md#when-no-tool-is-connected); [ad-manage/references/watch-and-sessions.md, "what each level permits here"](../core/skills/ad-manage/references/watch-and-sessions.md#what-each-level-permits-here)
 - **Check:** Did the platform confirm each change, and does each have an entry with its undo, with the last known good updated?
 - **Evidence:** The platform's confirmations; the entries in ads/changes/.
 - **If it fails:** A change not confirmed is logged as not carried out. With no tool or no approval, the list is marked prepared, not carried out.

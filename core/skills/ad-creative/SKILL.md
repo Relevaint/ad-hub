@@ -61,15 +61,15 @@ gated on proof.
 
 ## Work order
 
-Get the work order for the output before starting, and work it one layer at a time under
-[staged work](../../_system/staged-work.md):
+Get the work order for the output before starting. It says what to read now, what waits
+for its layer, and the layers in order; [staged work](../../_system/staged-work.md) has
+the rules.
 
 ```
 node <hub>/core/_system/scripts/workorder.mjs --for "<the request>"
 ```
 
-or open it from [work-orders/](../../../work-orders/README.md). Open each layer with
-`--layer` as it is reached; each points at a section below. This skill owns `ad-batch`, `ad-concepts`, `ad-copy`, `static-ad`, `video-ad`, `ad-remix`, `claims-check`. A video also follows the parts in [references/video-build.md](references/video-build.md).
+This skill owns `ad-batch`, `ad-concepts`, `ad-copy`, `static-ad`, `video-ad`, `ad-remix`, `claims-check`. A video also follows the parts in [references/video-build.md](references/video-build.md).
 
 ## Modes
 
@@ -91,9 +91,10 @@ or open it from [work-orders/](../../../work-orders/README.md). Open each layer 
 
 ## Method
 
-Read `references/creative-passes.md`, `references/opening-dynamics.md`,
+The method lives in `references/creative-passes.md`, `references/opening-dynamics.md`,
 `references/copy-and-hooks.md`, `references/composition-review.md` and
-`references/claims-and-policy.md` before drafting.
+`references/claims-and-policy.md`. The work order's layers bring in each section as it
+is reached; nothing is drafted ahead of the pass that governs it.
 The required sequence is fundamentals -> premises -> independent casting/treatment ->
 visual stop -> connected hook/turn/offer -> adversarial concept review -> authorized
 production/render review. Each pass produces a short decision record and has a return
@@ -123,8 +124,7 @@ a credential, a guarantee, a speed, a price, a result, a story, a comparison, ur
 scarcity. Each one maps to a row in the offer's proof table, Owner-confirmed or
 Observed with its source, or it is cut. A fact that would help and is not on file
 becomes a marked blank in the draft, `[confirm: years in business]`, never a guess.
-Testimonials and purported real customer stories require recorded permission; an
-uncleared customer story is not used in any disguise, and the reply says so in one line. An AI-made person is never
+An AI-made person is never
 presented as a customer. Urgency and scarcity are true and dated from the calendar or
 the offer's limits. `references/claims-and-policy.md` has the full gate; load it for
 every batch and every check.
@@ -155,9 +155,9 @@ static (the first frame is the image). Then the body, per the play. Copy princip
 from the reviews, all defaults: specific beats broad; lead with a real number when one
 exists; call out the situation; clear beats clever, no puns; the desire is the headline
 and the product is the means; open a loop the landing page closes; name the fear
-yourself; lift a striking phrase from a real review when it is cleared; say who it is
-not for. Use the buyers' own words from `research/voc.md`, quoted accurately and cited
-by ID in the brief; a private line is language, never a testimonial, until cleared.
+yourself; lift a striking phrase from a real review; say who it is
+not for. Use the buyers' own words from `research/voc.md`, cited
+by ID in the brief.
 
 Customer-facing copy follows the hub's copy standard: no em dashes, no emojis, plain
 language, no filler, no hedging (`AGENTS.md`, doctrine 10). The business's voice comes
@@ -231,8 +231,7 @@ Before writing the summary, check every ad:
   set to reach a count; no aggregate score hides a failed gate.
 - One job, and it is the sentence in the ledger row.
 - Hook written as text, sound and first frame.
-- Every claim maps to a proof row; every missing fact is a marked blank; no testimonial
-  without permission; no AI-made customer; urgency and scarcity true.
+- Every claim maps to a proof row; every missing fact is a marked blank; no AI-made customer; urgency and scarcity true.
 - No personal attribute asserted or implied; required strings exact and in place;
   restricted-category rules applied.
 - Copy standard met: no em dashes, no emojis, plain, specific.
@@ -241,7 +240,7 @@ Before writing the summary, check every ad:
   An authorized vertical is an edit, not a crop.
 - For production, render inspected or row left at `copy-ready` with the reason.
   Concepts remain concept records, not asset statuses; no ledger promotion.
-- Buyers' words quoted accurately and cited.
+- Buyers' words cited.
 - The output is labelled with the data it rests on, and says it is untested.
 
 ## Output

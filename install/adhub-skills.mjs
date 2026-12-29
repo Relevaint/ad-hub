@@ -65,10 +65,8 @@ function pointer(skill, hubRef, owned = []) {
     ? `3. Build in layers. Get the work order for what was asked:
    \`node ${p("core/_system/scripts/workorder.mjs")} --for "<the request>"\`
    (or open \`${p("work-orders/README.md")}\`). This skill owns: ${owned.join(", ")}.
-   Load everything the work order lists, then work one layer at a time, opening each with
-   \`--layer\` as it is reached (the work order prints the command): build it, answer its
-   check from the evidence it names, write its line in the layer record. Do not draft the finished output and check it afterward. The rules are in
-   \`${p("core/_system/staged-work.md")}\`.
+   It says what to read now and what waits for its layer. Work it one layer at a time
+   under \`${p("core/_system/staged-work.md")}\`.
 `
     : "";
   const k = staged ? 1 : 0;
@@ -85,8 +83,9 @@ truth. Do not copy its content into this repo.
 
 Do these in order, every time this skill runs:
 
-1. Read \`${p(`core/skills/${skill.folder}/SKILL.md`)}\` in full now, and every reference it
-   tells you to load. Reading it in an earlier session does not count.
+1. Read \`${p(`core/skills/${skill.folder}/SKILL.md`)}\` in full now. Its references are
+   read when the work order's layers reach them. Reading it in an earlier session does
+   not count.
 2. Load this business's context the way the skill declares it:
    \`node ${p("core/_system/scripts/context.mjs")} --for ${skill.name} --root .\`
    Add \`--offer <slug>\` when the work is for one offer.

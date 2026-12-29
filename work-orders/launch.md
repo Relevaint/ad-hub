@@ -8,17 +8,22 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** creates paused and activates, only under ads/authority.md and a recorded approval
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-launch/SKILL.md](../core/skills/ad-launch/SKILL.md)
-2. [core/skills/ad-launch/references/launch-sequence.md](../core/skills/ad-launch/references/launch-sequence.md)
-3. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
-4. [core/_system/schemas/change-entry.md](../core/_system/schemas/change-entry.md)
-5. [core/_system/schemas/authority.md](../core/_system/schemas/authority.md)
+2. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
+3. [core/_system/schemas/change-entry.md](../core/_system/schemas/change-entry.md)
+4. [core/_system/schemas/authority.md](../core/_system/schemas/authority.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-launch/references/launch-sequence.md](../core/skills/ad-launch/references/launch-sequence.md)
+
+## Read only when it applies
 
 - the business runs on Meta, before writing the change list: [meta-system/SKILL.md](../meta-system/SKILL.md)
 - the business runs on Meta, for the call and its status on each step of the change list: [meta-system/references/action-map.md](../meta-system/references/action-map.md)
@@ -33,7 +38,7 @@ Also, when it applies:
 ### 1. Check the eight gates (`gates`)
 
 - **Build:** Each of the eight gates named clear or open: authority, level, approval, measurable result, finished ads, category, spend, the ID thread.
-- **Method:** [ad-launch/SKILL.md, "the gates"](../core/skills/ad-launch/SKILL.md#the-gates); [ad-launch/references/launch-sequence.md, "checking each gate"](../core/skills/ad-launch/references/launch-sequence.md#checking-each-gate)
+- **Method:** [ad-launch/SKILL.md, "the gates"](../core/skills/ad-launch/SKILL.md#the-gates); [ad-launch/references/launch-sequence.md, "checking each gate"](../core/skills/ad-launch/references/launch-sequence.md#checking-each-gate); [ad-launch/references/launch-sequence.md, "account protection"](../core/skills/ad-launch/references/launch-sequence.md#account-protection)
 - **Check:** Is each of the eight gates named clear or open, read from the files, with the open ones listed by number?
 - **Evidence:** For each gate, the line that settles it: authority.md, the offer file, the platform file's result test, the creative files' verdicts, the ledger, the calendar. Then `all clear`, or `open: <numbers>` with what clears each and who.
 - **If it fails:** A gate that was not read is read now from its file; one that cannot be read here counts as open. An open gate is not a fail of this layer: it decides how far the session may go. Nothing is created without authority on file, and nothing is activated while any gate is open.
@@ -41,7 +46,7 @@ Also, when it applies:
 ### 2. Build the change list (`change-list`)
 
 - **Build:** Every object to create or change, in order, with settings in plain words and before and after values.
-- **Method:** [ad-launch/SKILL.md, "1 build the change list"](../core/skills/ad-launch/SKILL.md#1-build-the-change-list); [ad-launch/references/launch-sequence.md, "the dry run"](../core/skills/ad-launch/references/launch-sequence.md#the-dry-run)
+- **Method:** [ad-launch/SKILL.md, "1 build the change list"](../core/skills/ad-launch/SKILL.md#1-build-the-change-list); [ad-launch/references/launch-sequence.md, "the dry run"](../core/skills/ad-launch/references/launch-sequence.md#the-dry-run); [ad-launch/references/launch-sequence.md, "introducing new ads into a live set"](../core/skills/ad-launch/references/launch-sequence.md#introducing-new-ads-into-a-live-set)
 - **Check:** Is every object listed in order, created paused, named by ID with the ID on its link, each with the platform layer's call and that call's status, and the plan's safe-to-bold mix kept?
 - **Evidence:** The list against the platform file's change list, the test plan's batch and the platform layer's action map; any budget in plain money beside the number the tool takes; the preview step named with who can run it.
 - **If it fails:** Correct the list before anything is validated. A step with no call named is looked up in the platform layer, never guessed.
@@ -73,7 +78,7 @@ Also, when it applies:
 ### 6. Record the approval (`approval`)
 
 - **Build:** The approval line in the approvals log, in the approver's words.
-- **Method:** [ad-launch/SKILL.md, "5 record the approval then activate"](../core/skills/ad-launch/SKILL.md#5-record-the-approval-then-activate); [ad-launch/references/launch-sequence.md, "what counts as an approval"](../core/skills/ad-launch/references/launch-sequence.md#what-counts-as-an-approval)
+- **Method:** [ad-launch/SKILL.md, "5 record the approval then activate"](../core/skills/ad-launch/SKILL.md#5-record-the-approval-then-activate); [ad-launch/references/launch-sequence.md, "what counts as an approval"](../core/skills/ad-launch/references/launch-sequence.md#what-counts-as-an-approval); [ad-launch/references/launch-sequence.md, "restricted categories at any level"](../core/skills/ad-launch/references/launch-sequence.md#restricted-categories-at-any-level)
 - **Check:** Is there a line in the approvals log from someone who can approve, covering exactly these ads, dated, in their words, written before any activation?
 - **Evidence:** The approvals log line.
 - **If it fails:** No line, a relayed approval the business's rules do not accept, or a restricted category without a fresh approval: nothing is activated.

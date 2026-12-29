@@ -8,19 +8,24 @@
 **Part of:** [`ad-batch`](ad-batch.md)
 **Live account:** not reached
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-creative/SKILL.md](../core/skills/ad-creative/SKILL.md)
-2. [core/skills/ad-creative/references/creative-passes.md](../core/skills/ad-creative/references/creative-passes.md)
-3. [core/skills/ad-creative/references/opening-dynamics.md](../core/skills/ad-creative/references/opening-dynamics.md)
-4. [core/skills/ad-creative/references/copy-and-hooks.md](../core/skills/ad-creative/references/copy-and-hooks.md)
-5. [core/skills/ad-creative/references/composition-review.md](../core/skills/ad-creative/references/composition-review.md)
-6. [core/skills/ad-creative/references/claims-and-policy.md](../core/skills/ad-creative/references/claims-and-policy.md)
-7. [core/_system/schemas/creative.md](../core/_system/schemas/creative.md)
+2. [core/skills/ad-creative/references/opening-dynamics.md](../core/skills/ad-creative/references/opening-dynamics.md)
+3. [core/skills/ad-creative/references/composition-review.md](../core/skills/ad-creative/references/composition-review.md)
+4. [core/_system/schemas/creative.md](../core/_system/schemas/creative.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-creative/references/creative-passes.md](../core/skills/ad-creative/references/creative-passes.md)
+- [core/skills/ad-creative/references/copy-and-hooks.md](../core/skills/ad-creative/references/copy-and-hooks.md)
+- [core/skills/ad-creative/references/claims-and-policy.md](../core/skills/ad-creative/references/claims-and-policy.md)
+
+## Read only when it applies
 
 - the remix is a video: [core/skills/ad-creative/references/video-build.md](../core/skills/ad-creative/references/video-build.md)
 
@@ -58,8 +63,8 @@ Also, when it applies:
 ### 4. Copy per placement (`copy`)
 
 - **Build:** The fields the remix changes, within the platform layer's lengths, and the claims map for anything new.
-- **Method:** [ad-creative/SKILL.md, "4 develop and reject concepts then write the copy"](../core/skills/ad-creative/SKILL.md#4-develop-and-reject-concepts-then-write-the-copy); [ad-creative/references/claims-and-policy.md, "the gate"](../core/skills/ad-creative/references/claims-and-policy.md#the-gate)
-- **Check:** Is every new word true to the claims map, with recorded permission behind any testimonial, free of personal attributes and in the copy standard, with the fixed element unchanged?
+- **Method:** [ad-creative/SKILL.md, "4 develop and reject concepts then write the copy"](../core/skills/ad-creative/SKILL.md#4-develop-and-reject-concepts-then-write-the-copy); [ad-creative/references/claims-and-policy.md, "the gate"](../core/skills/ad-creative/references/claims-and-policy.md#the-gate); [ad-creative/references/copy-and-hooks.md, "copy principles"](../core/skills/ad-creative/references/copy-and-hooks.md#copy-principles); [ad-creative/references/copy-and-hooks.md, "using the buyers words"](../core/skills/ad-creative/references/copy-and-hooks.md#using-the-buyers-words); [ad-creative/references/copy-and-hooks.md, "marked blanks"](../core/skills/ad-creative/references/copy-and-hooks.md#marked-blanks); [ad-creative/references/copy-and-hooks.md, "copy standard"](../core/skills/ad-creative/references/copy-and-hooks.md#copy-standard); [ad-creative/references/claims-and-policy.md, "what counts as a claim"](../core/skills/ad-creative/references/claims-and-policy.md#what-counts-as-a-claim); [ad-creative/references/claims-and-policy.md, "personal attributes"](../core/skills/ad-creative/references/claims-and-policy.md#personal-attributes); [ad-creative/references/claims-and-policy.md, "restricted categories"](../core/skills/ad-creative/references/claims-and-policy.md#restricted-categories); [ad-creative/references/claims-and-policy.md, "required strings"](../core/skills/ad-creative/references/claims-and-policy.md#required-strings)
+- **Check:** Is every new word true to the claims map, free of personal attributes and in the copy standard, with the fixed element unchanged?
 - **Evidence:** The new fields read against the claims map and the proof table; the fixed element beside the original.
 - **If it fails:** Rewrite the failing field here; copy that only works by changing a second thing returns to the change layer.
 
@@ -81,7 +86,7 @@ Also, when it applies:
 
 ### Whole output (`whole`)
 
-- **Method:** [ad-creative/SKILL.md, "quality gate"](../core/skills/ad-creative/SKILL.md#quality-gate)
+- **Method:** [ad-creative/SKILL.md, "quality gate"](../core/skills/ad-creative/SKILL.md#quality-gate); [ad-creative/references/claims-and-policy.md, "the check report"](../core/skills/ad-creative/references/claims-and-policy.md#the-check-report)
 - **Check:** Would the result tell the business something about the one variable, with the proven element untouched?
 - **Evidence:** The original and the remix read side by side.
 - **If it fails:** Restore the fixed element; return to the change layer.

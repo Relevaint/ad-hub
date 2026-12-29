@@ -36,7 +36,7 @@ Ad-Hub/
 ├── BUILD-PLAN.md        build queue with a brief per skill
 ├── PROVENANCE.md        where outside material came from
 ├── people/              operator profile
-├── work-orders/         one page per output: what to load, the layers to build and check (generated)
+├── work-orders/         one page per output: what to read and when, the layers to build and check (generated)
 ├── install/             plug-in mechanism for business repos: adhub- pointer generator and hook
 ├── source-notes/        written reviews of outside sources, in our own words
 ├── core/                the chassis, platform-neutral
@@ -65,7 +65,7 @@ All nine skills are built.
 Load only the skill and references the job needs.
 
 **Know the output?** Go one step further than the skill: every output has a work order,
-a page that lists what to load and the layers to build and check, in order.
+a page that lists what to read and when, and the layers to build and check, in order.
 
 ```
 node core/_system/scripts/workorder.mjs --for "<what was asked for>"

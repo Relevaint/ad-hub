@@ -10,9 +10,9 @@
 **Contains:** [`readiness`](readiness.md), [`audience-report`](audience-report.md), [`competitor-report`](competitor-report.md), [`test-plan`](test-plan.md), [`ad-batch`](ad-batch.md), [`tracking-setup`](tracking-setup.md), [`launch`](launch.md), [`daily-watch`](daily-watch.md), [`management-session`](management-session.md), [`results-review`](results-review.md)
 **Live account:** only through launch and management, under recorded authority
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/start-here/SKILL.md](../core/skills/start-here/SKILL.md)
 2. [core/_system/spend-authority.md](../core/_system/spend-authority.md)

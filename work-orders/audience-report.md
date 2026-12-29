@@ -8,14 +8,19 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** read-only, own ad comments only, and only when ads/authority.md exists
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/audience-research/SKILL.md](../core/skills/audience-research/SKILL.md)
-2. [core/skills/audience-research/references/sources.md](../core/skills/audience-research/references/sources.md)
-3. [core/_system/schemas/voc.md](../core/_system/schemas/voc.md)
-4. [core/_system/schemas/audience.md](../core/_system/schemas/audience.md)
+2. [core/_system/schemas/voc.md](../core/_system/schemas/voc.md)
+3. [core/_system/schemas/audience.md](../core/_system/schemas/audience.md)
+
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/audience-research/references/sources.md](../core/skills/audience-research/references/sources.md)
 
 ## Needs
 
@@ -35,7 +40,7 @@ Build this one layer at a time, in order, under [staged work](../core/_system/st
 ### 2. Walk the sources (`source-walk`)
 
 - **Build:** Verbatim lines in research/voc.md, one row each, with source, date, link or file, ID and tag; and the table of sources walked and not reached.
-- **Method:** [audience-research/SKILL.md, "2 walk the sources and record lines as you read"](../core/skills/audience-research/SKILL.md#2-walk-the-sources-and-record-lines-as-you-read); [audience-research/SKILL.md, "3 budget and stop rule"](../core/skills/audience-research/SKILL.md#3-budget-and-stop-rule); [audience-research/references/sources.md, "what counts as reading"](../core/skills/audience-research/references/sources.md#what-counts-as-reading)
+- **Method:** [audience-research/SKILL.md, "2 walk the sources and record lines as you read"](../core/skills/audience-research/SKILL.md#2-walk-the-sources-and-record-lines-as-you-read); [audience-research/SKILL.md, "3 budget and stop rule"](../core/skills/audience-research/SKILL.md#3-budget-and-stop-rule); [audience-research/references/sources.md, "what counts as reading"](../core/skills/audience-research/references/sources.md#what-counts-as-reading); [audience-research/references/sources.md, "the reputation walk"](../core/skills/audience-research/references/sources.md#the-reputation-walk); [audience-research/references/sources.md, "review mining the questions to ask of the material"](../core/skills/audience-research/references/sources.md#review-mining-the-questions-to-ask-of-the-material); [audience-research/references/sources.md, "by business type"](../core/skills/audience-research/references/sources.md#by-business-type); [audience-research/references/sources.md, "platform limits"](../core/skills/audience-research/references/sources.md#platform-limits); [audience-research/references/sources.md, "privacy"](../core/skills/audience-research/references/sources.md#privacy)
 - **Check:** Was every recorded line read on its own page or file, never a search snippet, quoted exactly with its source, and is every source that could not be reached named?
 - **Evidence:** A sample of voc.md rows opened against their pages; the sources-walked table including the blocked ones.
 - **If it fails:** A line that cannot be traced is removed. A blocked source is a named gap, never filled from memory.

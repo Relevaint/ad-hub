@@ -6,6 +6,27 @@ Every session ends by updating this file, committing, and pushing. Not committed
 
 ## Last Session
 
+- **When:** 2026-12-29, reading less per job.
+- **Operator:** Clay. He asked for the look through his master thread, then said "Do 1 - 4 for now" in this thread.
+- **Platform:** Claude Code (remote). Branch `clay/load-per-layer`.
+- **Request:** Look for bloat and over-reading in the hub, then make the first four fixes proposed.
+- **What changed. This is a release: it changes how every skill is read in every business repo.**
+  - Read per layer. A work order no longer says "Load first" for everything. "Read now" is the owner skill, the shared system files (`core/_system/`) and any listed file no layer points into. A skill reference is read section by section: `workorder.mjs --layer` now prints the text of the sections that layer names, once, and at the first layer that opens a file it lists the sections no layer of that work order names.
+  - The map got about 60 new pointers so that every method and rule section a job needs is named by one of its layers (claims policy, copy principles, the opening mechanisms, the test-design sections and so on). Before this the pointers covered about 40% of the references and the rest was only read because everything was loaded up front.
+  - `staged-work.md` is shorter: "When something changes" moved to `core/_system/change-recheck.md`, "Changing the map" moved to `CONVENTIONS.md` with the new read-when rule.
+  - The work-order summary is shorter: no trigger phrases, no change table, the states table prints with the last layer.
+  - The loop is written out once, in `staged-work.md`. The pointer, the nine skills' "Work order" sections and the work-order header now only point at it.
+- **What it saves, measured.** Reading before the first layer: down about 55% on the creative jobs, 15 to 25% on most others. Total reading over a full job: down about 6% across all 23 work orders, close to nothing on a full copy, static or video job, 10 to 23% on concepts, remix, rollback, troubleshooting, daily watch and the weekly report. The first estimate given to Clay (about half) was too high: once the missing pointers were added, nearly every reference section turned out to be needed by a full job.
+- **Consent rules removed (Clay, 2026-12-29, in this thread).** The hub no longer judges whether anyone gave consent to use a review, a testimonial, a customer story or a private line: it cannot know what was agreed offline, and the business decides what runs when it approves the ad. Removed from the claims gate, the creative skill, `copy-and-hooks.md`, `audience-research`, the `voc` schema, intake, the map's claims layer (now named "Claims") and regression case 01. Also removed: "quote buyers' words exactly" in the creative files. Still in force: the truth rule (nothing invented, AI-made people never presented as customers) and a business's own rules in its own files (case 04's story is still held back, because that business's README says to check its permission column). Lesson for agents: when Clay strikes a rule, take it out; do not write a new rule in its place from what he said in passing.
+- **Gate:** `npm test` passes (35 of 35). Regression, fresh agents, this branch: case 02 daily watch passes all four criteria. Case 01 `ad-creative` copy: first run asked the business to confirm reviewer consent (unchanged `main` did the same); after the consent rule came out a rerun used the review and asked nothing about consent, and the other four criteria held. That rerun read a mid-edit wording of the rule, not the final shorter one.
+- **Found, not acted on:**
+  - `opening-dynamics.md` sections no creative job now reads: the Your Song worked example, "How to use it in a batch", "What this does not change". Candidates to cut or to point at.
+  - Still open from the look: `HANDOFF.md` is about 17k tokens and `AGENTS.md` about 9.5k; a lighter staged-work contract is untested (Clay's call, it reopens the 2026-11-15 requirement).
+  - No reference in this repo points into the Marketing Hub's old `AGENTS.md` or README sections (checked after its 2026-12-29 restructure).
+- **Next:** Clay decides on the testimonial rule, the three unread sections, and whether to test a lighter contract. Business repos with committed pointers should rerun `install/adhub-skills.mjs` to get the shorter pointer text; the old text still works.
+
+## Previous session: 2026-12-12, instruction cleanup
+
 - **When:** 2026-12-12, instruction cleanup.
 - **Operator:** Clay. The session was started from his master thread and the platform account matches `people/clay.md`; he had not yet replied in this thread when the PR was opened.
 - **Platform:** Claude Code (remote). Branch `clay/cleanup-dead-refs-and-caps`.

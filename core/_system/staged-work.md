@@ -3,7 +3,8 @@
 Owner requirement (Clay, 2026-11-15). Every output this hub makes is built in layers.
 Build one layer, check it against its one question, repair it if it fails, and only then
 let the next layer rely on it. When the layers are done, check the assembled output as a
-whole. This page is the contract. The work order for each output says which layers apply:
+whole. This page is the contract, and the one place the loop is written out; skills, pointers
+and work orders only point here. The work order for each output says which layers apply:
 [work-orders/](../../work-orders/README.md).
 
 Why it exists: an agent asked to be creative, follow the structure and judge the audience
@@ -17,10 +18,14 @@ skipped layer visible to the agent itself and to whoever reads the result.
    prints its summary, or read [work-orders/README.md](../../work-orders/README.md) and open
    the file for the output. A request that is unclear or spans several outputs goes to `start-here`, which
    names the work orders in order.
-2. **Load everything it lists.** The owner skill and each file under "Load first", in full,
-   plus the conditional ones that apply. Reading a file in an earlier session does not count.
+2. **Read what it lists, when it says.** The files under "Read now", in full: the owner
+   skill and the formats the output is written to. A file under "Read at the layer that
+   names it" is not read up front: each layer prints the section it needs. A conditional
+   file is read only when its condition holds. Reading a file in an earlier session does
+   not count.
 3. **Work the layers in order.** Open each layer as it is reached:
-   `workorder.mjs --id <work order> --layer <layer id>`. For each layer: build that layer only, answer its check
+   `workorder.mjs --id <work order> --layer <layer id>`. It prints the layer and the text
+   of the reference sections it points at; read them then. For each layer: build that layer only, answer its check
    from the evidence it names, write its line in the layer record, then move on. When the
    output writes a file, the layer's result goes into that file before the next layer
    starts: the finished piece is assembled from the layer results, never drafted first
@@ -57,16 +62,17 @@ skipped layer visible to the agent itself and to whoever reads the result.
   your hands is made before delivery: a review with no second reviewer is done in a
   separate pass and passes as a self-review.
 - **Naming a gap is a pass.** A layer whose job is to find out whether something is
-  there (a result source, a second set of numbers, permission to quote a review) passes
+  there (a result source, a second set of numbers) passes
   when it records the gap plainly with who clears it. Writing as if the thing were
   there is the fail.
 - **A part passing does not pass its parent.** A good hook and a good product shot can tell
   unrelated stories; two good ads can test the same thing by accident; a good ad can promise
   what its page does not deliver.
 - **When something upstream changes, its dependents lose their pass.** The work order's
-  "When something changes" table names what to check again. Check those again; leave
-  unaffected work alone. An old verdict does not carry over a changed claim, offer, brief
-  or promise.
+  "When something changes" table (`--all`) names what to check again. Check those again;
+  leave unaffected work alone. An old verdict does not carry over a changed claim, offer,
+  brief or promise. A change after work has passed is its own work order,
+  `change-recheck`; its steps are in [change-recheck.md](change-recheck.md).
 - **Scope narrows the output, never the layers' standard.** Quick mode makes one thing, not
   a workshop; Concepts stops before production. The layers that apply to what was asked
   still run in full.
@@ -79,34 +85,6 @@ skipped layer visible to the agent itself and to whoever reads the result.
 - **Use a fresh reviewer for review layers when one is available,** given the brief, the
   constraints and the work, without the author's pitch or scores. Otherwise review in a
   separate pass and call it self-review.
-
-## When something changes
-
-A price, a claim, a proof row, an offer term, the landing page, the audience or the brief
-changes after work has passed. The work order is `change-recheck`:
-
-1. Record the change in the `ads/` file that owns the fact, with its status, source and
-   date. Keep the old value with its date. A fact that lives in the business's own files
-   outside `ads/` is the business's to change: list it, never edit it.
-2. List what rested on the old version: search the business's `ads/` folder for the old
-   value and its wording. Each hit has an owner and a work order, and that work order's
-   "When something changes" table names the layers to check again.
-3. Correct each dependent under its own work order. A changed ad keeps to
-   [ledger-row.md](schemas/ledger-row.md) for its ID: a revision suffix or a new ID from
-   `ad-strategy`, never an edited one.
-4. In the updated record, a layer the change did not touch is `carried`, with the date
-   of the record it passed in. Only the layers the change table names are run again.
-   Work made before layer records existed carries from its dated checks section only
-   where that section shows the layer's check, and the row says so. A layer the old
-   checks never covered is run again, not carried.
-5. Set each state to what its new record supports. An approval that covered the old
-   version does not cover the new one. A live ad that still carries the old claim goes
-   at the top of the reply with a prepared pause list. Pausing it needs the go-ahead of
-   someone who can approve: the emergency stop covers only the conditions on its own
-   list.
-
-Work the change did not touch is left as it is: a new price does not regenerate an image
-with no price in it.
 
 ## The layer record
 
@@ -158,12 +136,3 @@ checked with what it needs. The full record stays in the file; show it in chat o
 asked. A state is a claim: `creative-ready` says a render was inspected, `live` says the
 platform confirmed it. Tested structure is not tested performance, and no state here
 predicts that an ad will win.
-
-## Changing the map
-
-The source is [work-orders.json](work-orders.json). Edit it, then run
-`node core/_system/scripts/workorder.mjs --write` to regenerate `work-orders/`, and
-`npm test`. The gate fails when an owner is not a built skill, a file or heading a layer
-points at is missing, a built skill owns no work order, or the generated files are out of
-date. A layer points at the method in its skill or reference; the method is never copied
-into the map.

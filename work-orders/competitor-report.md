@@ -8,15 +8,20 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** read-only library search through the business's own connector, where one exists
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/competitor-ads/SKILL.md](../core/skills/competitor-ads/SKILL.md)
-2. [core/skills/competitor-ads/references/reading-an-ad.md](../core/skills/competitor-ads/references/reading-an-ad.md)
-3. [core/_system/schemas/competitors.md](../core/_system/schemas/competitors.md)
+2. [core/_system/schemas/competitors.md](../core/_system/schemas/competitors.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/competitor-ads/references/reading-an-ad.md](../core/skills/competitor-ads/references/reading-an-ad.md)
+
+## Read only when it applies
 
 - the library is Meta's: [meta-system/references/ad-library.md](../meta-system/references/ad-library.md)
 
@@ -38,7 +43,7 @@ Also, when it applies:
 ### 2. Pull each advertiser's active ads (`advertisers`)
 
 - **Build:** Per advertiser: active ad count, oldest start date, starts in the last ninety days, format mix, versions, landing pages.
-- **Method:** [competitor-ads/SKILL.md, "2 pull each advertisers active ads"](../core/skills/competitor-ads/SKILL.md#2-pull-each-advertisers-active-ads); [competitor-ads/references/reading-an-ad.md, "the measures claude workflows review"](../core/skills/competitor-ads/references/reading-an-ad.md#the-measures-claude-workflows-review); [competitor-ads/SKILL.md, "when the library cannot be opened"](../core/skills/competitor-ads/SKILL.md#when-the-library-cannot-be-opened)
+- **Method:** [competitor-ads/SKILL.md, "2 pull each advertisers active ads"](../core/skills/competitor-ads/SKILL.md#2-pull-each-advertisers-active-ads); [competitor-ads/references/reading-an-ad.md, "the measures claude workflows review"](../core/skills/competitor-ads/references/reading-an-ad.md#the-measures-claude-workflows-review); [competitor-ads/SKILL.md, "when the library cannot be opened"](../core/skills/competitor-ads/SKILL.md#when-the-library-cannot-be-opened); [competitor-ads/references/reading-an-ad.md, "model from the right advertisers course review module 13"](../core/skills/competitor-ads/references/reading-an-ad.md#model-from-the-right-advertisers-course-review-module-13); [competitor-ads/references/reading-an-ad.md, "the signals and what they do not mean"](../core/skills/competitor-ads/references/reading-an-ad.md#the-signals-and-what-they-do-not-mean)
 - **Check:** Is every measure Observed with a library link and the date seen, with an empty result retried once and counts marked as lower bounds where only search worked?
 - **Evidence:** The library pages opened, or the plain statement that the library could not be opened and what was read instead.
 - **If it fails:** Record what was actually seen and label the data line to match. Nothing from the library is written as Observed when it was not opened.
@@ -46,7 +51,7 @@ Also, when it applies:
 ### 3. Read the ads worth keeping (`breakdowns`)
 
 - **Build:** A breakdown of each kept ad: hook as text, first frame and sound; style; message and proof; offer and ask; call-out; format.
-- **Method:** [competitor-ads/SKILL.md, "3 read the ads worth keeping"](../core/skills/competitor-ads/SKILL.md#3-read-the-ads-worth-keeping); [competitor-ads/references/reading-an-ad.md, "what counts as seen"](../core/skills/competitor-ads/references/reading-an-ad.md#what-counts-as-seen)
+- **Method:** [competitor-ads/SKILL.md, "3 read the ads worth keeping"](../core/skills/competitor-ads/SKILL.md#3-read-the-ads-worth-keeping); [competitor-ads/references/reading-an-ad.md, "what counts as seen"](../core/skills/competitor-ads/references/reading-an-ad.md#what-counts-as-seen); [competitor-ads/references/reading-an-ad.md, "breaking down one ad"](../core/skills/competitor-ads/references/reading-an-ad.md#breaking-down-one-ad)
 - **Check:** Is each kept ad broken down from what was actually seen, with every unwatched video marked not seen and nothing described from a thumbnail?
 - **Evidence:** Each kept ad's page or screenshot, and its watched or not-seen field.
 - **If it fails:** An incomplete breakdown stays marked incomplete and cannot feed a pattern as fact.

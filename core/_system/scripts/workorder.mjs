@@ -19,11 +19,13 @@
 // --for matches a request against each entry's phrases and prints the work order's summary
 //   (--id prints it by id). It is a word match, a convenience for finding the page, not a
 //   substitute for reading the request: no clear winner prints the candidates and points at
-//   start-here. The summary lists the layers by number, name and id; --all prints the whole
-//   page, as work-orders/<id>.md shows it.
+//   start-here. The summary says what to read now and what waits for its layer, and lists
+//   the layers by number, name and id; --all prints the whole page, as work-orders/<id>.md
+//   shows it.
 // --layer prints one layer of a work order: what to build, the method, the check, the
-//   evidence, where a failure goes back to, its place and the next layer. It reads and
-//   writes nothing.
+//   evidence, where a failure goes back to, its place and the next layer, then the text of
+//   the reference sections that layer points at, read live from their files. The last
+//   layer also prints the states. It writes nothing.
 // --record checks a "## Layer record" table (or the one-line form used in a reply) in a
 //   file, or on standard input with "-": every layer present, one verdict per row, every
 //   pass with evidence that the check was made, the state supported by the rows.
@@ -184,6 +186,32 @@ export function validate(hub) {
 
 const link = (prefix, target, label) => `[${label || target}](${prefix}${target})`;
 
+// The text of one section of a hub file: its heading line through the line before the next
+// heading of the same or a higher level. Read live from the file, never stored in the map.
+export function section(hub, file, anchor) {
+  const lines = readFileSync(path.join(hub, file), "utf8").split("\n");
+  let start = -1, level = 0, fence = false;
+  for (let i = 0; i < lines.length; i++) {
+    if (/^(```|~~~)/.test(lines[i])) fence = !fence;
+    const m = fence ? null : lines[i].match(/^(#{1,6})\s+(.*)$/);
+    if (!m) continue;
+    if (start < 0) { if (slug(m[2]) === anchor) { start = i; level = m[1].length; } }
+    else if (m[1].length <= level) return lines.slice(start, i).join("\n").trim();
+  }
+  return start < 0 ? null : lines.slice(start).join("\n").trim();
+}
+
+// A work order's "load" list, split by when each file is read. Before the first layer: the
+// owner skill, every shared system file (the hard rules and the formats, core/_system/),
+// and any file no layer points into. A skill's own reference that layers point into is
+// read at those layers, the sections they name: "--layer" prints them.
+export function loadSplit(o) {
+  const pointed = new Set(layersOf(o).flatMap((l) => list(l.method)).map((m) => String(m).split("#")[0]));
+  const now = [], later = [];
+  list(o.load).forEach((f, i) => (i === 0 || f.startsWith("core/_system/") || !pointed.has(f) ? now : later).push(f));
+  return { now, later };
+}
+
 function methodLinks(prefix, methods) {
   return list(methods).map((m) => {
     const [file, anchor] = String(m).split("#");
@@ -211,16 +239,53 @@ function layerLines(l, prefix) {
   return L;
 }
 
-// One layer, as "--layer" prints it.
-export function renderLayer(o, layerId, prefix = "") {
+// The states table, as the page and the last layer show it.
+function stateLines(o) {
+  const L = ["| State | Only when these passed | Means |", "| --- | --- | --- |"];
+  for (const s of list(o.states)) {
+    const strict = list(s.must_pass);
+    L.push(`| ${s.state} | ${list(s.needs).map((x) => (strict.includes(x) ? `**\`${x}\`**` : `\`${x}\``)).join(", ") || "nothing yet"} | ${s.means} |`);
+  }
+  L.push(`| ${UNIVERSAL_STATE} | nothing yet | A layer failed or could not be checked; say which and what it needs. |`, "");
+  L.push("A layer in bold must be `pass`, or `carried` from an earlier record; `n/a` is not accepted there. The others may also be `n/a` with the reason. The whole-output row is never `n/a`, and no state stands on `n/a` rows alone. A layer outside the list that failed or was not checked is named beside the state. A state takes no exceptions (`rechecked, except the live ads`): claim the weaker state and name what remains.");
+  return L;
+}
+
+// One layer, as "--layer" prints it: the layer, then the text of each method section it
+// points at outside the owner skill (which was read in full before the first layer).
+export function renderLayer(o, layerId, prefix = "", hub = null) {
   const all = layersOf(o);
   const i = all.findIndex((l) => l.id === layerId);
   if (i < 0) throw new UsageError(`work order ${o.id} has no layer "${layerId}"; its layers: ${all.map((l) => l.id).join(", ")}`);
   const l = all[i];
+  const last = i + 1 === all.length;
   const L = [];
   L.push(`# ${o.name} (\`${o.id}\`), layer ${i + 1} of ${all.length}: ${l.name} (\`${l.id}\`)`, "");
   L.push(...layerLines(l, prefix), "");
-  L.push(i + 1 < all.length ? `Next: \`${all[i + 1].id}\`. Build and check this layer first.` : "This is the last layer. Then write the layer record and report only the state it supports.");
+  L.push(last ? "This is the last layer. Then write the layer record and report only the state it supports." : `Next: \`${all[i + 1].id}\`. Build and check this layer first.`);
+  if (last) L.push("", "## What it can be called", "", ...stateLines(o));
+  if (hub) {
+    const skill = list(o.load)[0];
+    const whole = [], parts = [], again = [];
+    for (const m of list(l.method)) {
+      const [file, anchor] = String(m).split("#");
+      if (file === skill) continue;
+      if (!anchor) { whole.push(file); continue; }
+      const before = all.slice(0, i).find((x) => list(x.method).includes(m));
+      if (before) { again.push(`"${anchor.replace(/-/g, " ")}" (with \`${before.id}\`)`); continue; }
+      const text = section(hub, file, anchor);
+      if (text) parts.push(`<!-- from ${file} -->\n${text}`);
+    }
+    const { later } = loadSplit(o);
+    const used = new Set(all.flatMap((x) => list(x.method)).map(String));
+    const first = (f) => all.find((x) => list(x.method).some((m) => String(m).split("#")[0] === f)) === l;
+    const rest = later.filter(first).map((f) => [f, headings(path.join(hub, f)).filter((h) => !used.has(`${f}#${h}`) && section(hub, f, h) && /^## /.test(section(hub, f, h)))]).filter(([, hs]) => hs.length);
+    const loose = rest.length ? `Not tied to a layer of this work order, open only if this job turns out to need it: ${rest.map(([f, hs]) => `\`${f}\` (${hs.map((h) => h.replace(/-/g, " ")).join("; ")})`).join(", ")}.` : "";
+    if (whole.length) L.push("", `Read in full for this layer: ${whole.map((f) => `\`${f}\``).join(", ")}.`);
+    if (parts.length) L.push("", "## Method text for this layer", "", "The sections named above, as they stand in their files. The sections in the owner skill are not repeated here.", "", parts.join("\n\n"));
+    if (again.length) L.push("", `Already printed at an earlier layer, not repeated: ${again.join("; ")}.`);
+    if (loose) L.push("", loose);
+  }
   return L.join("\n");
 }
 
@@ -229,19 +294,25 @@ export function render(o, map, prefix = "", summary = false) {
   const wo = woLink(prefix);
   const L = [];
   L.push(`# Work order: ${o.name} (\`${o.id}\`)`, "");
-  L.push(`**When the ask is:** ${list(o.say).map((p) => `"${p}"`).join(", ")}`, "");
+  if (!summary) L.push(`**When the ask is:** ${list(o.say).map((p) => `"${p}"`).join(", ")}`, "");
   if (o.not_for) L.push(`**Not this:** ${o.not_for}`, "");
   L.push(`**Owner:** \`${o.owner}\`${o.mode ? ` (${o.mode})` : ""}`);
   if (list(o.part_of).length) L.push(`**Part of:** ${list(o.part_of).map(wo).join(", ")}`);
   if (list(o.contains).length) L.push(`**Contains:** ${list(o.contains).map(wo).join(", ")}`);
   if (list(o.parts).length) L.push(`**Its parts:** ${list(o.parts).join("; ")}`);
   L.push(`**Live account:** ${o.live || "not reached"}`, "");
-  L.push(`Build this one layer at a time, in order, under ${link(prefix, "core/_system/staged-work.md", "staged work")}. For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.`, "");
+  L.push(`Work it one layer at a time, under ${link(prefix, "core/_system/staged-work.md", "staged work")}.`, "");
 
-  L.push("## Load first", "");
-  list(o.load).forEach((f, i) => L.push(`${i + 1}. ${link(prefix, f)}`));
+  const { now, later } = loadSplit(o);
+  L.push("## Read now", "");
+  now.forEach((f, i) => L.push(`${i + 1}. ${link(prefix, f)}`));
+  if (later.length) {
+    L.push("", "## Read at the layer that names it", "");
+    L.push("Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.", "");
+    for (const f of later) L.push(`- ${link(prefix, f)}`);
+  }
   if (list(o.load_when).length) {
-    L.push("", "Also, when it applies:", "");
+    L.push("", "## Read only when it applies", "");
     for (const w of list(o.load_when)) L.push(`- ${w.when}: ${link(prefix, w.file)}`);
   }
   if (o.needs) {
@@ -253,7 +324,7 @@ export function render(o, map, prefix = "", summary = false) {
   L.push("", "## Layers", "");
   if (summary) {
     layersOf(o).forEach((l, i) => L.push(`${i + 1}. ${l.name} (\`${l.id}\`)`));
-    L.push("", `Open each layer when you reach it: \`workorder.mjs --id ${o.id} --layer <layer id>\`. \`--all\` prints every layer at once.`, "");
+    L.push("", `Open each layer when you reach it: \`workorder.mjs --id ${o.id} --layer <layer id>\`. \`--all\` prints the whole page.`, "");
   } else {
     list(o.layers).forEach((l, i) => {
       L.push(`### ${i + 1}. ${l.name} (\`${l.id}\`)`, "");
@@ -261,6 +332,19 @@ export function render(o, map, prefix = "", summary = false) {
     });
     L.push("### Whole output (`whole`)", "");
     L.push(...layerLines({ ...o.whole, build: undefined }, prefix), "");
+  }
+
+  if (summary) {
+    if (list(o.recheck).length) L.push(`If a fact, the page or the brief changes after a layer passed, the layers to check again are in the whole page: \`workorder.mjs --id ${o.id} --all\`, "When something changes".`, "");
+    L.push(`States: ${[...list(o.states).map((s) => s.state), UNIVERSAL_STATE].map((x) => `\`${x}\``).join(", ")}. What each one needs prints with the last layer.`, "");
+    L.push("## Layer record", "", `Where it goes: ${o.record}`, "", "```markdown", "## Layer record", `Work order: ${o.id}`, "Date: <YYYY-MM-DD>");
+    L.push("| Layer | Verdict | Evidence: what was looked at | Fix made or return |", "| --- | --- | --- | --- |");
+    list(o.layers).forEach((l, i) => L.push(`| ${i + 1} ${l.id} |  |  |  |`));
+    L.push("| whole |  |  |  |", "State:", "```", "");
+    L.push("In a reply with no file, the record is one line, in exactly this shape:", "");
+    L.push("```", `Layers (${o.id}): ${list(o.layers)[0].id} pass (what was looked at) · <next layer> not checked (why, and who can) · ... · whole pass (what was looked at). State: <state>`, "```", "");
+    L.push("Check it before you send it: `workorder.mjs --record <file>`, or pipe the reply in with `--record -`.", "");
+    return L.join("\n");
   }
 
   if (list(o.recheck).length) {
@@ -273,13 +357,7 @@ export function render(o, map, prefix = "", summary = false) {
     L.push("");
   }
 
-  L.push("## What it can be called", "", "| State | Only when these passed | Means |", "| --- | --- | --- |");
-  for (const s of list(o.states)) {
-    const strict = list(s.must_pass);
-    L.push(`| ${s.state} | ${list(s.needs).map((x) => (strict.includes(x) ? `**\`${x}\`**` : `\`${x}\``)).join(", ") || "nothing yet"} | ${s.means} |`);
-  }
-  L.push(`| ${UNIVERSAL_STATE} | nothing yet | A layer failed or could not be checked; say which and what it needs. |`, "");
-  L.push("A layer in bold must be `pass`, or `carried` from an earlier record; `n/a` is not accepted there. The others may also be `n/a` with the reason. The whole-output row is never `n/a`, and no state stands on `n/a` rows alone. A layer outside the list that failed or was not checked is named beside the state. A state takes no exceptions (`rechecked, except the live ads`): claim the weaker state and name what remains.", "");
+  L.push("## What it can be called", "", ...stateLines(o), "");
 
   L.push("## Layer record", "", `Where it goes: ${o.record}`, "", "```markdown", "## Layer record", `Work order: ${o.id}`, "Date: <YYYY-MM-DD>");
   L.push("| Layer | Verdict | Evidence: what was looked at | Fix made or return |", "| --- | --- | --- | --- |");
@@ -296,7 +374,7 @@ export function render(o, map, prefix = "", summary = false) {
 export function renderIndex(map) {
   const L = [];
   L.push("# Work orders", "");
-  L.push("One page per output this hub makes. Each page lists what to load and the layers to build and check, in order. The rules are in [staged work](../core/_system/staged-work.md). Find the row for what was asked, open its page, and work it one layer at a time. An unclear or multi-step request starts with `start-here`.", "");
+  L.push("One page per output this hub makes. Each page lists what to read and when, and the layers to build and check, in order. The rules are in [staged work](../core/_system/staged-work.md). Find the row for what was asked, open its page, and work it one layer at a time. An unclear or multi-step request starts with `start-here`.", "");
   L.push("```", 'node <hub>/core/_system/scripts/workorder.mjs --for "<what was asked for>"', "```", "");
   L.push("| When the ask is | Work order | Owner | Layers |", "| --- | --- | --- | --- |");
   for (const o of list(map.work_orders)) {
@@ -543,7 +621,7 @@ export function main(argv) {
     const o = list(map.work_orders).find((x) => x.id === args.id);
     if (!o) throw new UsageError(`no work order "${args.id}"; --list shows them`);
     if (args.layer) {
-      console.log(renderLayer(o, args.layer));
+      console.log(renderLayer(o, args.layer, "", hub));
       return 0;
     }
     console.log(`Paths are relative to the hub: ${hub}\n`);

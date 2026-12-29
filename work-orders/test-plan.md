@@ -8,16 +8,21 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** not reached
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-strategy/SKILL.md](../core/skills/ad-strategy/SKILL.md)
-2. [core/skills/ad-strategy/references/test-design.md](../core/skills/ad-strategy/references/test-design.md)
-3. [core/skills/ad-strategy/references/plays.md](../core/skills/ad-strategy/references/plays.md)
-4. [core/_system/schemas/diagnosis.md](../core/_system/schemas/diagnosis.md)
-5. [core/_system/schemas/test-plan.md](../core/_system/schemas/test-plan.md)
-6. [core/_system/schemas/ledger-row.md](../core/_system/schemas/ledger-row.md)
+2. [core/skills/ad-strategy/references/plays.md](../core/skills/ad-strategy/references/plays.md)
+3. [core/_system/schemas/diagnosis.md](../core/_system/schemas/diagnosis.md)
+4. [core/_system/schemas/test-plan.md](../core/_system/schemas/test-plan.md)
+5. [core/_system/schemas/ledger-row.md](../core/_system/schemas/ledger-row.md)
+
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-strategy/references/test-design.md](../core/skills/ad-strategy/references/test-design.md)
 
 ## Needs
 
@@ -61,7 +66,7 @@ Build this one layer at a time, in order, under [staged work](../core/_system/st
 ### 5. Build the batch (`batch`)
 
 - **Build:** One ledger row per ad, created as planned: ID, tags, and one sentence saying what it tests that the others do not; one testing focus for the batch.
-- **Method:** [ad-strategy/SKILL.md, "5 build the batch"](../core/skills/ad-strategy/SKILL.md#5-build-the-batch); [ad-strategy/references/test-design.md, "what each batch tests the ladder"](../core/skills/ad-strategy/references/test-design.md#what-each-batch-tests-the-ladder)
+- **Method:** [ad-strategy/SKILL.md, "5 build the batch"](../core/skills/ad-strategy/SKILL.md#5-build-the-batch); [ad-strategy/references/test-design.md, "what each batch tests the ladder"](../core/skills/ad-strategy/references/test-design.md#what-each-batch-tests-the-ladder); [ad-strategy/references/test-design.md, "batch size and the hold rule"](../core/skills/ad-strategy/references/test-design.md#batch-size-and-the-hold-rule)
 - **Check:** Does every row have an ID in the right form, every tag filled, and a reason no other row shares?
 - **Evidence:** The rows read side by side; the plan's focus line.
 - **If it fails:** Two rows with the same reason are one ad: cut or change one. Padding is removed.
@@ -69,7 +74,7 @@ Build this one layer at a time, in order, under [staged work](../core/_system/st
 ### 6. Design the test from this offer's numbers (`test-design`)
 
 - **Build:** The bar, the time to a confident answer, cadence, batch size, spend inside the ceilings, and the rulebook ad-manage will apply.
-- **Method:** [ad-strategy/SKILL.md, "6 design the test from this offers numbers"](../core/skills/ad-strategy/SKILL.md#6-design-the-test-from-this-offers-numbers); [ad-strategy/references/test-design.md, "time to a confident answer"](../core/skills/ad-strategy/references/test-design.md#time-to-a-confident-answer); [ad-strategy/references/test-design.md, "the rulebook per offer"](../core/skills/ad-strategy/references/test-design.md#the-rulebook-per-offer)
+- **Method:** [ad-strategy/SKILL.md, "6 design the test from this offers numbers"](../core/skills/ad-strategy/SKILL.md#6-design-the-test-from-this-offers-numbers); [ad-strategy/references/test-design.md, "time to a confident answer"](../core/skills/ad-strategy/references/test-design.md#time-to-a-confident-answer); [ad-strategy/references/test-design.md, "the rulebook per offer"](../core/skills/ad-strategy/references/test-design.md#the-rulebook-per-offer); [ad-strategy/references/test-design.md, "the bar comes from the offer file"](../core/skills/ad-strategy/references/test-design.md#the-bar-comes-from-the-offer-file); [ad-strategy/references/test-design.md, "cadence"](../core/skills/ad-strategy/references/test-design.md#cadence); [ad-strategy/references/test-design.md, "budget stays inside authority"](../core/skills/ad-strategy/references/test-design.md#budget-stays-inside-authority); [ad-strategy/references/test-design.md, "business before algorithm"](../core/skills/ad-strategy/references/test-design.md#business-before-algorithm); [ad-strategy/references/test-design.md, "very low volume"](../core/skills/ad-strategy/references/test-design.md#very-low-volume); [ad-strategy/references/test-design.md, "writing the plan honestly"](../core/skills/ad-strategy/references/test-design.md#writing-the-plan-honestly)
 - **Check:** Do the bar, window, cadence, batch size and spend come from this offer's own numbers and ceilings, with volume sourced or stated once as an assumption?
 - **Evidence:** The offer file's break-even with its working; the authority ceilings; the calendar; the arithmetic shown.
 - **If it fails:** Replace the rule of thumb with the offer's figure. When volume is too low to judge the batch, make the batch smaller or the window longer and say so.

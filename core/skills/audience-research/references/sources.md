@@ -49,7 +49,7 @@ service area is part of who buys: lines from outside it count less.
 **Professional service, consultancy, agency.** Client conversations and discovery call
 notes (held by the business); the places buyers ask peers (industry forums, professional
 networks, podcast and newsletter comments); review platforms for that kind of service;
-testimonials the business has permission to use. Buyers here describe the trigger
+the business's testimonials. Buyers here describe the trigger
 (what broke, who left, what deadline) more than the service; capture the trigger.
 
 **Regulated category (housing, credit, employment, health).** Same sources, with two

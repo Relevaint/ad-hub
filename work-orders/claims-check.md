@@ -9,14 +9,19 @@
 **Owner:** `ad-creative` (Check)
 **Live account:** not reached
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-creative/SKILL.md](../core/skills/ad-creative/SKILL.md)
-2. [core/skills/ad-creative/references/claims-and-policy.md](../core/skills/ad-creative/references/claims-and-policy.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-creative/references/claims-and-policy.md](../core/skills/ad-creative/references/claims-and-policy.md)
+
+## Read only when it applies
 
 - the business runs on Meta: [meta-system/references/policy-notes.md](../meta-system/references/policy-notes.md)
 - the copy belongs to an ad that will also be judged as creative: [core/skills/ad-creative/references/creative-passes.md](../core/skills/ad-creative/references/creative-passes.md)
@@ -40,7 +45,7 @@ Also, when it applies:
 
 - **Build:** Each claim mapped to a proof row, Owner-confirmed or Observed with its source, or flagged.
 - **Method:** [ad-creative/references/claims-and-policy.md, "the gate"](../core/skills/ad-creative/references/claims-and-policy.md#the-gate)
-- **Check:** Does each claim point at a row in the offer's proof table, with testimonials and customer stories showing recorded permission?
+- **Check:** Does each claim point at a row in the offer's proof table?
 - **Evidence:** The offer file's proof table.
 - **If it fails:** Flag the claim as unsupported. Do not create a proof row; proof is the business's to supply.
 

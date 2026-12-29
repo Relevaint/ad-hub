@@ -52,15 +52,15 @@ the offer by the thing sold, and say that `start-here` records it. One offer at 
 
 ## Work order
 
-Get the work order for the output before starting, and work it one layer at a time under
-[staged work](../../_system/staged-work.md):
+Get the work order for the output before starting. It says what to read now, what waits
+for its layer, and the layers in order; [staged work](../../_system/staged-work.md) has
+the rules.
 
 ```
 node <hub>/core/_system/scripts/workorder.mjs --for "<the request>"
 ```
 
-or open it from [work-orders/](../../../work-orders/README.md). Open each layer with
-`--layer` as it is reached; each points at a section below. This skill owns `audience-report`.
+This skill owns `audience-report`.
 
 ## Where buyers speak
 
@@ -97,8 +97,7 @@ Record verbatim lines into `research/voc.md` as you go, one row per line, each w
 its source, date, link or file, and an ID. Record only what you read. A search result
 snippet is a lead to a page, not a quote, until the page is opened; a line read on the
 page is quoted exactly, with its link. Private material the business holds (emails, call
-notes) is marked as held by the business: fine for research, usable in an ad only once
-the business clears it in the offer's proof table.
+notes) is marked as held by the business.
 
 Tag each line with what it shows: trigger (what set them looking), desire, objection,
 complaint, praise, alternative (what they compared or used before), phrase (a striking
