@@ -8,16 +8,21 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** reads and dry runs only, under ads/authority.md; creates nothing
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-setup/SKILL.md](../core/skills/ad-setup/SKILL.md)
-2. [core/skills/ad-setup/references/signal-path.md](../core/skills/ad-setup/references/signal-path.md)
-3. [core/_system/schemas/platform.md](../core/_system/schemas/platform.md)
-4. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
+2. [core/_system/schemas/platform.md](../core/_system/schemas/platform.md)
+3. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-setup/references/signal-path.md](../core/skills/ad-setup/references/signal-path.md)
+
+## Read only when it applies
 
 - the business runs on Meta: [meta-system/SKILL.md](../meta-system/SKILL.md)
 - the business runs on Meta, before any platform fact is written: [meta-system/references/result-signals.md](../meta-system/references/result-signals.md)
@@ -33,7 +38,7 @@ Also, when it applies:
 ### 1. Choose the signal (`signal`)
 
 - **Build:** The one status sent back to the platform, with the alternatives rejected and why.
-- **Method:** [ad-setup/SKILL.md, "1 choose the signal"](../core/skills/ad-setup/SKILL.md#1-choose-the-signal); [ad-setup/references/signal-path.md, "the three tests a candidate signal must pass"](../core/skills/ad-setup/references/signal-path.md#the-three-tests-a-candidate-signal-must-pass)
+- **Method:** [ad-setup/SKILL.md, "1 choose the signal"](../core/skills/ad-setup/SKILL.md#1-choose-the-signal); [ad-setup/references/signal-path.md, "the three tests a candidate signal must pass"](../core/skills/ad-setup/references/signal-path.md#the-three-tests-a-candidate-signal-must-pass); [ad-setup/references/signal-path.md, "the decision table"](../core/skills/ad-setup/references/signal-path.md#the-decision-table); [ad-setup/references/signal-path.md, "volume"](../core/skills/ad-setup/references/signal-path.md#volume)
 - **Check:** Is it the earliest status that marks a real buyer and arrives in time, with each rejected alternative named with its reason?
 - **Evidence:** The offer file's result loop; the decision table; the pipeline's real timings from the business.
 - **If it fails:** Choose again from the decision table. A result source that does not exist is a live gap for start-here and the business.
@@ -57,7 +62,7 @@ Also, when it applies:
 ### 4. Choose the conversion location (`conversion-location`)
 
 - **Build:** Where the result happens (a page, a native form, a message thread, a call), with the reason.
-- **Method:** [ad-setup/SKILL.md, "3 choose the conversion location as a test"](../core/skills/ad-setup/SKILL.md#3-choose-the-conversion-location-as-a-test)
+- **Method:** [ad-setup/SKILL.md, "3 choose the conversion location as a test"](../core/skills/ad-setup/SKILL.md#3-choose-the-conversion-location-as-a-test); [ad-setup/references/signal-path.md, "conversion location as a test"](../core/skills/ad-setup/references/signal-path.md#conversion-location-as-a-test)
 - **Check:** Is the choice stated with its reason and treated as a test the results will judge?
 - **Evidence:** The platform file's conversion-location line.
 - **If it fails:** State it as a test, not a rule.
@@ -81,7 +86,7 @@ Also, when it applies:
 ### 7. Record the baseline and the change list (`change-list`)
 
 - **Build:** The platform file: account identifier, signal and test, category check, baseline, and the numbered change list a launch would carry out.
-- **Method:** [ad-setup/SKILL.md, "6 record the baseline and the change list"](../core/skills/ad-setup/SKILL.md#6-record-the-baseline-and-the-change-list)
+- **Method:** [ad-setup/SKILL.md, "6 record the baseline and the change list"](../core/skills/ad-setup/SKILL.md#6-record-the-baseline-and-the-change-list); [ad-setup/references/signal-path.md, "what never goes in the platform file"](../core/skills/ad-setup/references/signal-path.md#what-never-goes-in-the-platform-file)
 - **Check:** Could ad-launch or a person carry out each numbered step from its before and after, creating nothing active?
 - **Evidence:** The change list read step by step.
 - **If it fails:** Add the missing before or after; remove any step that activates.

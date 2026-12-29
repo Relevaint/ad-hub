@@ -57,15 +57,15 @@ verification status; load it before writing the change list.
 
 ## Work order
 
-Get the work order for the output before starting, and work it one layer at a time under
-[staged work](../../_system/staged-work.md):
+Get the work order for the output before starting. It says what to read now, what waits
+for its layer, and the layers in order; [staged work](../../_system/staged-work.md) has
+the rules.
 
 ```
 node <hub>/core/_system/scripts/workorder.mjs --for "<the request>"
 ```
 
-or open it from [work-orders/](../../../work-orders/README.md). Open each layer with
-`--layer` as it is reached; each points at a section below. This skill owns `launch`.
+This skill owns `launch`.
 
 ## The gates
 

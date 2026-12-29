@@ -10,15 +10,20 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** read-only, under ads/authority.md
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-review/SKILL.md](../core/skills/ad-review/SKILL.md)
-2. [core/skills/ad-review/references/reading-results.md](../core/skills/ad-review/references/reading-results.md)
-3. [core/_system/schemas/results.md](../core/_system/schemas/results.md)
+2. [core/_system/schemas/results.md](../core/_system/schemas/results.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-review/references/reading-results.md](../core/skills/ad-review/references/reading-results.md)
+
+## Read only when it applies
 
 - the business runs on Meta, before any account read: [meta-system/SKILL.md](../meta-system/SKILL.md)
 - the business runs on Meta, for when figures stop changing: [meta-system/references/reporting.md](../meta-system/references/reporting.md)
@@ -49,7 +54,7 @@ Also, when it applies:
 ### 3. Explain with the secondary metrics (`explain`)
 
 - **Build:** What the hook rate, click rate, landing views and frequency suggest about why.
-- **Method:** [ad-review/SKILL.md, "3 explain with the secondary metrics"](../core/skills/ad-review/SKILL.md#3-explain-with-the-secondary-metrics)
+- **Method:** [ad-review/SKILL.md, "3 explain with the secondary metrics"](../core/skills/ad-review/SKILL.md#3-explain-with-the-secondary-metrics); [ad-review/references/reading-results.md, "explaining metrics course review 174 to 176"](../core/skills/ad-review/references/reading-results.md#explaining-metrics-course-review-174-to-176); [ad-review/references/reading-results.md, "spend against results ecommerce alley playbook"](../core/skills/ad-review/references/reading-results.md#spend-against-results-ecommerce-alley-playbook); [ad-review/references/reading-results.md, "funnel check for a direct online sale ecommerce alley playbook"](../core/skills/ad-review/references/reading-results.md#funnel-check-for-a-direct-online-sale-ecommerce-alley-playbook)
 - **Check:** Is every secondary-metric reading labelled as an explanation, never as the verdict?
 - **Evidence:** The Explained, not decided section.
 - **If it fails:** Relabel it; remove a verdict that rests on an explaining metric. With no explaining metrics in the snapshot this layer is not checked, and the review says who can pull them.
@@ -65,7 +70,7 @@ Also, when it applies:
 ### 5. Outside events before blame (`outside-events`)
 
 - **Build:** The change log, the calendar and anything the business names, for the window.
-- **Method:** [ad-review/SKILL.md, "5 outside events before blame"](../core/skills/ad-review/SKILL.md#5-outside-events-before-blame)
+- **Method:** [ad-review/SKILL.md, "5 outside events before blame"](../core/skills/ad-review/SKILL.md#5-outside-events-before-blame); [ad-review/references/reading-results.md, "outside events"](../core/skills/ad-review/references/reading-results.md#outside-events)
 - **Check:** Were the change log and the calendar checked before any change was blamed or any ad credited?
 - **Evidence:** The entries and events in the window, listed.
 - **If it fails:** Check them now and revise any cause that rested on a coincidence.

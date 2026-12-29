@@ -10,15 +10,20 @@
 **Part of:** [`ad-program`](ad-program.md)
 **Live account:** reads; pauses only under the pre-approved emergency stop
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-manage/SKILL.md](../core/skills/ad-manage/SKILL.md)
-2. [core/skills/ad-manage/references/watch-and-sessions.md](../core/skills/ad-manage/references/watch-and-sessions.md)
-3. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
+2. [core/_system/spend-authority.md](../core/_system/spend-authority.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-manage/references/watch-and-sessions.md](../core/skills/ad-manage/references/watch-and-sessions.md)
+
+## Read only when it applies
 
 - the business runs on Meta, before any account read or change: [meta-system/SKILL.md](../meta-system/SKILL.md)
 
@@ -48,7 +53,7 @@ Also, when it applies:
 ### 3. Act on an emergency, or leave it (`action`)
 
 - **Build:** An emergency pause under the pre-approved stop, a prepared pause list with a question, or nothing.
-- **Method:** [ad-manage/SKILL.md, "watch daily"](../core/skills/ad-manage/SKILL.md#watch-daily); [_system/spend-authority.md, "emergency stop"](../core/_system/spend-authority.md#emergency-stop)
+- **Method:** [ad-manage/SKILL.md, "watch daily"](../core/skills/ad-manage/SKILL.md#watch-daily); [_system/spend-authority.md, "emergency stop"](../core/_system/spend-authority.md#emergency-stop); [ad-manage/references/watch-and-sessions.md, "what each level permits here"](../core/skills/ad-manage/references/watch-and-sessions.md#what-each-level-permits-here); [ad-manage/references/watch-and-sessions.md, "when no tool is connected"](../core/skills/ad-manage/references/watch-and-sessions.md#when-no-tool-is-connected)
 - **Check:** Was anything changed only because an emergency condition was met and the emergency stop is pre-approved, with everything else left for the session?
 - **Evidence:** The emergency-stop box in authority.md; the platform's confirmation of the pause, or the entry marked not carried out.
 - **If it fails:** A change made outside the list is rolled back and reported. A pause the platform did not confirm is logged as not carried out.

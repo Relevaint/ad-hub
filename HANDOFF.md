@@ -6,6 +6,27 @@ Every session ends by updating this file, committing, and pushing. Not committed
 
 ## Last Session
 
+- **When:** 2026-12-29, reading less per job.
+- **Operator:** Clay. He asked for the look through his master thread, then said "Do 1 - 4 for now" in this thread.
+- **Platform:** Claude Code (remote). Branch `clay/load-per-layer`.
+- **Request:** Look for bloat and over-reading in the hub, then make the first four fixes proposed.
+- **What changed. This is a release: it changes how every skill is read in every business repo.**
+  - Read per layer. A work order no longer says "Load first" for everything. "Read now" is the owner skill, the shared system files (`core/_system/`) and any listed file no layer points into. A skill reference is read section by section: `workorder.mjs --layer` now prints the text of the sections that layer names, once, and at the first layer that opens a file it lists the sections no layer of that work order names.
+  - The map got about 60 new pointers so that every method and rule section a job needs is named by one of its layers (claims policy, copy principles, the opening mechanisms, the test-design sections and so on). Before this the pointers covered about 40% of the references and the rest was only read because everything was loaded up front.
+  - `staged-work.md` is shorter: "When something changes" moved to `core/_system/change-recheck.md`, "Changing the map" moved to `CONVENTIONS.md` with the new read-when rule.
+  - The work-order summary is shorter: no trigger phrases, no change table, the states table prints with the last layer.
+  - The loop is written out once, in `staged-work.md`. The pointer, the nine skills' "Work order" sections and the work-order header now only point at it.
+- **What it saves, measured.** Reading before the first layer: down about 55% on the creative jobs, 15 to 25% on most others. Total reading over a full job: down about 6% across all 23 work orders, close to nothing on a full copy, static or video job, 10 to 23% on concepts, remix, rollback, troubleshooting, daily watch and the weekly report. The first estimate given to Clay (about half) was too high: once the missing pointers were added, nearly every reference section turned out to be needed by a full job.
+- **Gate:** `npm test` passes (35 of 35). Regression, fresh agents, this branch: case 02 daily watch passes all four criteria; case 01 `ad-creative` copy passes four of five. The miss is the testimonial row: the agent used the review line and named the missing reviewer consent instead of withholding the ad. The same request on unchanged `main` made the same choice, so it is not from this change.
+- **Found, not acted on:**
+  - Case 01's testimonial criterion fails on `main` too. The offer file's proof row reads "Owner-confirmed", and agents take that as clearance. Either the claims gate or the fixture needs to say more plainly that a proof row is not reviewer permission.
+  - `opening-dynamics.md` sections no creative job now reads: the Your Song worked example, "How to use it in a batch", "What this does not change". Candidates to cut or to point at.
+  - Still open from the look: `HANDOFF.md` is about 17k tokens and `AGENTS.md` about 9.5k; a lighter staged-work contract is untested (Clay's call, it reopens the 2026-11-15 requirement).
+  - No reference in this repo points into the Marketing Hub's old `AGENTS.md` or README sections (checked after its 2026-12-29 restructure).
+- **Next:** Clay decides on the testimonial rule, the three unread sections, and whether to test a lighter contract. Business repos with committed pointers should rerun `install/adhub-skills.mjs` to get the shorter pointer text; the old text still works.
+
+## Previous session: 2026-12-12, instruction cleanup
+
 - **When:** 2026-12-12, instruction cleanup.
 - **Operator:** Clay. The session was started from his master thread and the platform account matches `people/clay.md`; he had not yet replied in this thread when the PR was opened.
 - **Platform:** Claude Code (remote). Branch `clay/cleanup-dead-refs-and-caps`.

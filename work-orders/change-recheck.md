@@ -10,16 +10,16 @@
 **Contains:** [`ad-copy`](ad-copy.md), [`static-ad`](static-ad.md), [`video-ad`](video-ad.md), [`ad-remix`](ad-remix.md), [`test-plan`](test-plan.md), [`tracking-setup`](tracking-setup.md), [`launch`](launch.md)
 **Live account:** not reached from here; a live ad that carries the old claim is reported first with a prepared pause list, and paused only on the go-ahead of someone who can approve
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/start-here/SKILL.md](../core/skills/start-here/SKILL.md)
-2. [core/_system/staged-work.md](../core/_system/staged-work.md)
+2. [core/_system/change-recheck.md](../core/_system/change-recheck.md)
 3. [core/_system/memory-contract.md](../core/_system/memory-contract.md)
 4. [core/_system/schemas/ledger-row.md](../core/_system/schemas/ledger-row.md)
 
-Also, when it applies:
+## Read only when it applies
 
 - the changed fact belongs in an offer file: [core/_system/schemas/offer.md](../core/_system/schemas/offer.md)
 - an approved or live ad is affected: [core/_system/spend-authority.md](../core/_system/spend-authority.md)
@@ -42,7 +42,7 @@ Also, when it applies:
 ### 2. List what rested on the old version (`dependents`)
 
 - **Build:** Every file, field, asset, number and approval in ads/ that used the old fact, each with the work order that owns it. The list goes in the reply, one line per hit: the file or ad ID, its owner work order, the layers to check again, and what was done.
-- **Method:** [_system/staged-work.md, "when something changes"](../core/_system/staged-work.md#when-something-changes)
+- **Method:** [_system/change-recheck.md, "when something changes after work has passed"](../core/_system/change-recheck.md#when-something-changes-after-work-has-passed)
 - **Check:** Was ads/ searched for the old value and its wording, and does each hit name its owner and the layers its work order says to check again?
 - **Evidence:** The search of ads/ for the old value; each hit against its work order's change table.
 - **If it fails:** Search again with the other ways the fact was written (a price in words, a rounded number, a paraphrase).
@@ -51,7 +51,7 @@ Also, when it applies:
 
 - **Build:** Each dependent corrected by its owner under its own work order. A changed ad gets a revision suffix or a new ID from ad-strategy, never an edited one. Layers the change did not touch are carried.
 - **Run:** [`ad-copy`](ad-copy.md), [`static-ad`](static-ad.md), [`video-ad`](video-ad.md), [`ad-remix`](ad-remix.md), [`test-plan`](test-plan.md), [`tracking-setup`](tracking-setup.md), [`launch`](launch.md) (only the ones on the list, and only the layers their change tables name)
-- **Method:** [_system/staged-work.md, "when something changes"](../core/_system/staged-work.md#when-something-changes); [_system/schemas/ledger-row.md, "ad id"](../core/_system/schemas/ledger-row.md#ad-id)
+- **Method:** [_system/change-recheck.md, "when something changes after work has passed"](../core/_system/change-recheck.md#when-something-changes-after-work-has-passed); [_system/schemas/ledger-row.md, "ad id"](../core/_system/schemas/ledger-row.md#ad-id)
 - **Check:** Has every dependent on the list been checked again through the layers its change table names, with untouched layers carried and nothing else redone?
 - **Evidence:** The list of dependents with a verdict beside each; each dependent's layer record, dated after the change.
 - **If it fails:** If any dependent could not be checked here, this layer is not checked: name each one and who can check it. The state is then partly rechecked.

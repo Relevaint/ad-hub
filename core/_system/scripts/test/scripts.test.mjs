@@ -664,7 +664,9 @@ test("work orders: pointers in a business repo carry the staged-work step", asyn
     const text = fs.readFileSync(path.join(tmp, ".claude/skills/adhub-ad-creative/SKILL.md"), "utf8");
     assert.match(text, /workorder\.mjs --for "<the request>"/);
     assert.match(text, /This skill owns: .*ad-concepts.*static-ad/);
-    assert.match(text, /Do not draft\s+the finished output and check it afterward/);
+    assert.match(text, /what waits for its layer/);
+    assert.match(text, /_system\/staged-work\.md/);
+    assert.doesNotMatch(text, /every reference it\s+tells you to load/, "references wait for their layer");
     const steps = [...text.matchAll(/^(\d)\. /gm)].map((m) => Number(m[1]));
     assert.deepEqual(steps, steps.map((_, i) => i + 1), "pointer steps are numbered in order");
     const live = fs.readFileSync(path.join(tmp, ".claude/skills/adhub-ad-launch/SKILL.md"), "utf8");
@@ -679,9 +681,12 @@ test("work orders: pointers in a business repo carry the staged-work step", asyn
 test("staged work: the contract keeps its rules explicit", async () => {
   const { readFileSync } = await import("node:fs");
   const text = readFileSync(path.join(hubRoot, "core/_system/staged-work.md"), "utf8");
-  for (const rule of [/One layer, one question/, /Do not draft the finished piece and check it afterward/, /Evidence is something that was looked at/, /`n\/a` with the reason/, /`not checked` with the reason/, /does not pass its parent/, /dependents lose their pass/, /not a request for the operator to\s+approve each step/, /Three repair cycles/, /never padded/, /Tested structure is not tested performance/, /Naming a gap is a pass/, /One verdict per row/, /`carried`/, /a pass whose evidence says the check was not made is a `not checked`/, /emergency stop covers only/]) {
+  for (const rule of [/One layer, one question/, /Do not draft the finished piece and check it afterward/, /Evidence is something that was looked at/, /`n\/a` with the reason/, /`not checked` with the reason/, /does not pass its parent/, /dependents lose their pass/, /not a request for the operator to\s+approve each step/, /Three repair cycles/, /never padded/, /Tested structure is not tested performance/, /Naming a gap is a pass/, /One verdict per row/, /`carried`/, /a pass whose evidence says the check was not made is a `not checked`/, /the one place the loop is written out/]) {
     assert.match(text, rule);
   }
+  assert.doesNotMatch(text, /## Changing the map/, "map upkeep lives in CONVENTIONS, not the page every job reads");
+  assert.match(readFileSync(path.join(hubRoot, "core/_system/change-recheck.md"), "utf8"), /emergency stop covers only/);
+  assert.match(readFileSync(path.join(hubRoot, "core/_system/CONVENTIONS.md"), "utf8"), /## Changing the work-order map/);
   const video = readFileSync(path.join(hubRoot, "core/skills/ad-creative/references/video-build.md"), "utf8");
   assert.deepEqual([...video.matchAll(/^## Part (\d)\./gm)].map((m) => Number(m[1])), [1, 2, 3, 4, 5, 6, 7]);
   assert.match(video, /unplayed file is unverified/);
@@ -691,17 +696,23 @@ test("work orders: --for and --id print a summary, --all the whole page", () => 
   for (const args of [["--id", "static-ad"], ["--for", "make a static ad"]]) {
     const r = wo(...args);
     assert.equal(r.code, 0, r.err);
-    assert.match(r.out, /## Load first/);
+    assert.match(r.out, /## Read now\n\n1\. \[core\/skills\/ad-creative\/SKILL\.md\]/);
+    assert.match(r.out, /## Read at the layer that names it[\s\S]*creative-passes\.md/);
+    assert.doesNotMatch(r.out, /When the ask is/, "the summary drops the trigger phrases");
     assert.match(r.out, /^1\. Fundamentals \(`fundamentals`\)$/m);
     assert.match(r.out, /^12\. Whole output \(`whole`\)$/m);
     assert.match(r.out, /--id static-ad --layer <layer id>/);
-    assert.match(r.out, /## What it can be called/);
+    assert.match(r.out, /States: `copy-ready`, `creative-ready`.*`not ready`/);
+    assert.doesNotMatch(r.out, /## What it can be called/, "the states table waits for the last layer");
     assert.doesNotMatch(r.out, /\*\*Check:\*\*/, "the summary leaves the layers' details to --layer");
   }
   const all = wo("--id", "static-ad", "--all");
   assert.equal(all.code, 0, all.err);
   assert.match(all.out, /### 1\. Fundamentals \(`fundamentals`\)/);
   assert.match(all.out, /\*\*Check:\*\*/);
+  assert.match(all.out, /When the ask is/);
+  assert.match(all.out, /## When something changes/);
+  assert.match(all.out, /## What it can be called/);
   assert.doesNotMatch(all.out, /--layer <layer id>/);
 });
 
@@ -715,6 +726,8 @@ test("work orders: --layer prints one layer, its place and the next", async () =
     assert.match(r.stdout, /layer 2 of 12: Premises \(`premises`\)/);
     for (const k of ["Build", "Method", "Check", "Evidence", "If it fails"]) assert.match(r.stdout, new RegExp(`\\*\\*${k}:\\*\\*`));
     assert.match(r.stdout, /Next: `cast-treatment`/);
+    assert.match(r.stdout, /## Method text for this layer[\s\S]*## Pass 2\. Premises, not polished headlines/, "the layer prints the reference section it points at");
+    assert.doesNotMatch(r.stdout, /## Pass 3\./, "and stops at the next heading");
     assert.doesNotMatch(r.stdout, /Fundamentals/, "only the one layer is printed");
     assert.deepEqual(fs.readdirSync(tmp), [], "--layer writes nothing");
   } finally {
@@ -724,6 +737,7 @@ test("work orders: --layer prints one layer, its place and the next", async () =
   assert.equal(whole.code, 0, whole.err);
   assert.match(whole.out, /layer 12 of 12: Whole output \(`whole`\)/);
   assert.match(whole.out, /This is the last layer/);
+  assert.match(whole.out, /## What it can be called[\s\S]*\| creative-ready \|/, "the last layer prints the states");
   const bad = wo("--id", "static-ad", "--layer", "nope");
   assert.equal(bad.code, 2);
   assert.match(bad.err, /no layer "nope"; its layers: fundamentals, premises,.* whole/);

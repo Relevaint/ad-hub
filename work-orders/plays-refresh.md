@@ -9,14 +9,19 @@
 **Owner:** `ad-strategy` (Scout)
 **Live account:** not reached
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-strategy/SKILL.md](../core/skills/ad-strategy/SKILL.md)
 2. [core/_system/CONVENTIONS.md](../core/_system/CONVENTIONS.md)
-3. [source-notes/README.md](../source-notes/README.md)
-4. [core/skills/ad-strategy/references/plays.md](../core/skills/ad-strategy/references/plays.md)
+3. [core/skills/ad-strategy/references/plays.md](../core/skills/ad-strategy/references/plays.md)
+
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [source-notes/README.md](../source-notes/README.md)
 
 ## Needs
 
@@ -27,7 +32,7 @@ Build this one layer at a time, in order, under [staged work](../core/_system/st
 ### 1. Review the source (`source-review`)
 
 - **Build:** A written review in source-notes/, in our own words: why reviewed, what to retain, what not to import, where it conflicts.
-- **Method:** [_system/CONVENTIONS.md, "10 outside sources"](../core/_system/CONVENTIONS.md#10-outside-sources); [source-notes/README.md, "adding a source"](../source-notes/README.md#adding-a-source)
+- **Method:** [_system/CONVENTIONS.md, "10 outside sources"](../core/_system/CONVENTIONS.md#10-outside-sources); [source-notes/README.md, "adding a source"](../source-notes/README.md#adding-a-source); [source-notes/README.md, "format"](../source-notes/README.md#format); [source-notes/README.md, "index"](../source-notes/README.md#index)
 - **Check:** Is the review in our own words, with no raw transcript or course file stored, and is it indexed and recorded in PROVENANCE.md?
 - **Evidence:** The review file, the index row and the provenance row.
 - **If it fails:** Rewrite in our own words; remove stored source text.

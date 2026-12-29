@@ -191,3 +191,21 @@ two disagree. Keep it true in the same PR as the skill:
   check that can only pass by pretending is a bug in the map.
 - Layers shared by several outputs live once under `layer_sets` and are pulled in with
   `{"use": "<set>"}`.
+
+## Changing the work-order map
+
+The source is [work-orders.json](work-orders.json). Edit it, then run
+`node core/_system/scripts/workorder.mjs --write` to regenerate `work-orders/`, and
+`npm test`. The gate fails when an owner is not a built skill, a file or heading a layer
+points at is missing, a built skill owns no work order, or the generated files are out of
+date. A layer points at the method in its skill or reference; the method is never copied
+into the map.
+
+A layer's pointers decide what gets read (Clay, 2026-12-29). Before the first layer a job
+reads the owner skill, the shared system files on its load list, and any listed file no
+layer points into. A skill reference that layers point into is read section by section,
+at the layer that names each section. So a section a job needs must be named by one of
+its layers, or that job never sees it. When a reference gains a section, point the right
+layer at it in the same PR. `--layer` lists the sections of a file that no layer of the
+work order names, at the first layer that opens the file: read that line when checking
+a change.

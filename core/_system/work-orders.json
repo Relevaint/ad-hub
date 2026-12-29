@@ -10,7 +10,8 @@
         "build": "A compact brief: audience and situation, awareness and surface, one desire or problem, the offer and its defensible benefit, proof available and claims forbidden, one message and action, constraints, the exact deliverables asked for; plus a source note for the destination page and brand material actually looked at.",
         "method": [
           "core/skills/ad-creative/references/creative-passes.md#pass-1-fundamentals-before-creative",
-          "core/skills/ad-creative/SKILL.md#1-take-the-brief-from-the-row"
+          "core/skills/ad-creative/SKILL.md#1-take-the-brief-from-the-row",
+          "core/skills/ad-creative/references/creative-passes.md#scope-first"
         ],
         "check": "Can this ad do one clear job for this audience inside the brief, with every unknown fact left unknown?",
         "evidence": "The offer file's proof table and limits; the destination page opened and viewed, or the gap named; the ledger row's sentence when there is one.",
@@ -22,7 +23,11 @@
         "build": "Several materially different premises, one sentence each, with why this audience would care and why the product belongs in the resolution.",
         "method": [
           "core/skills/ad-creative/references/creative-passes.md#pass-2-premises-not-polished-headlines",
-          "core/skills/ad-creative/references/opening-dynamics.md#the-table-awareness-decides-the-opening"
+          "core/skills/ad-creative/references/opening-dynamics.md#the-table-awareness-decides-the-opening",
+          "core/skills/ad-creative/references/opening-dynamics.md#the-principle",
+          "core/skills/ad-creative/references/opening-dynamics.md#the-two-attentions-in-order-at-every-level",
+          "core/skills/ad-creative/references/opening-dynamics.md#the-mechanism-catalog",
+          "core/skills/ad-creative/references/opening-dynamics.md#the-outside-the-box-input-dynamic-refreshed-every-batch"
         ],
         "check": "Do the candidates differ in the underlying idea rather than the wording, and does each have a payoff the product is part of?",
         "evidence": "The premises side by side, with the ones rejected and why.",
@@ -48,7 +53,9 @@
         "build": "The actual first frame or single image, described concretely: focal point, action or contrast, what is understood at once, the question it raises; then its hierarchy: first read, supporting cue, product or action read.",
         "method": [
           "core/skills/ad-creative/references/creative-passes.md#pass-4-build-the-visual-stop",
-          "core/skills/ad-creative/references/composition-review.md#make-and-challenge-the-hierarchy"
+          "core/skills/ad-creative/references/composition-review.md#make-and-challenge-the-hierarchy",
+          "core/skills/ad-creative/references/opening-dynamics.md#the-stop-test-and-the-promise",
+          "core/skills/ad-creative/references/opening-dynamics.md#timing-rule-and-verification-limit"
         ],
         "check": "With the headline and sound taken away, would a distracted stranger have a specific reason to pause (or does the recorded opening dynamic's own test pass), and can the eye find the first read?",
         "evidence": "The frame description read alone with the copy hidden; the named reason to pause; the competing details removed, subordinated or kept on purpose.",
@@ -80,7 +87,11 @@
         "method": [
           "core/skills/ad-creative/SKILL.md#2-run-the-claims-gate-before-writing-a-word",
           "core/skills/ad-creative/SKILL.md#3-run-the-policy-and-rules-check",
-          "core/skills/ad-creative/references/claims-and-policy.md#the-gate"
+          "core/skills/ad-creative/references/claims-and-policy.md#the-gate",
+          "core/skills/ad-creative/references/claims-and-policy.md#what-counts-as-a-claim",
+          "core/skills/ad-creative/references/claims-and-policy.md#personal-attributes",
+          "core/skills/ad-creative/references/claims-and-policy.md#restricted-categories",
+          "core/skills/ad-creative/references/claims-and-policy.md#required-strings"
         ],
         "check": "Does every claim the ad makes or implies map to a proof row or stand as a marked blank, with recorded permission behind every testimonial or customer story, and no personal attribute asserted?",
         "evidence": "The claims map read against the offer file's proof table, row by row; for each testimonial or story, the recorded permission; required strings read from the business's file.",
@@ -119,7 +130,14 @@
         "method": [
           "core/skills/ad-creative/SKILL.md#4-develop-and-reject-concepts-then-write-the-copy",
           "core/skills/ad-creative/references/copy-and-hooks.md#the-hook",
-          "core/skills/ad-creative/references/claims-and-policy.md#the-gate"
+          "core/skills/ad-creative/references/claims-and-policy.md#the-gate",
+          "core/skills/ad-creative/references/copy-and-hooks.md#structures-by-style",
+          "core/skills/ad-creative/references/copy-and-hooks.md#copy-principles",
+          "core/skills/ad-creative/references/copy-and-hooks.md#using-the-buyers-words",
+          "core/skills/ad-creative/references/copy-and-hooks.md#marked-blanks",
+          "core/skills/ad-creative/references/copy-and-hooks.md#copy-standard",
+          "core/skills/ad-creative/references/claims-and-policy.md#personal-attributes",
+          "core/skills/ad-creative/references/claims-and-policy.md#required-strings"
         ],
         "check": "Is every word a person will read true to the claims map, free of personal attributes, in the business's voice and the copy standard, and does the hook still carry the concept that passed?",
         "evidence": "Each field read against the claims map; a testimonial appears only where the claims layer recorded its permission; required strings read from the business's file; the rubric scores.",
@@ -152,7 +170,8 @@
         "build": "An inspection of each actual file at the size it will be seen: a phone-width feed card or a full-screen vertical.",
         "method": [
           "core/skills/ad-creative/SKILL.md#6-inspect-the-render",
-          "core/skills/ad-creative/references/composition-review.md#make-and-challenge-the-hierarchy"
+          "core/skills/ad-creative/references/composition-review.md#make-and-challenge-the-hierarchy",
+          "core/skills/ad-creative/references/composition-review.md#learn-from-paired-images-without-copying-them"
         ],
         "check": "At delivery size, does the image stop on its own, read as one proposition at a glance, keep its hierarchy, and show exactly the gated claims with nothing cut off?",
         "evidence": "The actual pixels viewed at feed size with the copy hidden, then restored; the safe zones; the composition review repeated on the render; the rubric scores including Finish.",
@@ -169,7 +188,8 @@
         "name": "First frame",
         "build": "The actual first frame, described and composed.",
         "method": [
-          "core/skills/ad-creative/references/video-build.md#part-2-first-frame"
+          "core/skills/ad-creative/references/video-build.md#part-2-first-frame",
+          "core/skills/ad-creative/references/creative-passes.md#pass-7-authorized-production-and-execution-review"
         ],
         "check": "Does this frame pass the Pass 4 test recorded at the visual-stop layer: the visual-alone stop test for a cold visual feed, or the selected opening dynamic's test?",
         "evidence": "The frame viewed, with the headline and sound taken away.",
@@ -754,7 +774,7 @@
       "live": "not reached from here; a live ad that carries the old claim is reported first with a prepared pause list, and paused only on the go-ahead of someone who can approve",
       "load": [
         "core/skills/start-here/SKILL.md",
-        "core/_system/staged-work.md",
+        "core/_system/change-recheck.md",
         "core/_system/memory-contract.md",
         "core/_system/schemas/ledger-row.md"
       ],
@@ -793,7 +813,7 @@
           "name": "List what rested on the old version",
           "build": "Every file, field, asset, number and approval in ads/ that used the old fact, each with the work order that owns it. The list goes in the reply, one line per hit: the file or ad ID, its owner work order, the layers to check again, and what was done.",
           "method": [
-            "core/_system/staged-work.md#when-something-changes"
+            "core/_system/change-recheck.md#when-something-changes-after-work-has-passed"
           ],
           "check": "Was ads/ searched for the old value and its wording, and does each hit name its owner and the layers its work order says to check again?",
           "evidence": "The search of ads/ for the old value; each hit against its work order's change table.",
@@ -817,7 +837,7 @@
           "evidence": "The list of dependents with a verdict beside each; each dependent's layer record, dated after the change.",
           "on_fail": "If any dependent could not be checked here, this layer is not checked: name each one and who can check it. The state is then partly rechecked.",
           "method": [
-            "core/_system/staged-work.md#when-something-changes",
+            "core/_system/change-recheck.md#when-something-changes-after-work-has-passed",
             "core/_system/schemas/ledger-row.md#ad-id"
           ]
         },
@@ -936,7 +956,12 @@
           "method": [
             "core/skills/audience-research/SKILL.md#2-walk-the-sources-and-record-lines-as-you-read",
             "core/skills/audience-research/SKILL.md#3-budget-and-stop-rule",
-            "core/skills/audience-research/references/sources.md#what-counts-as-reading"
+            "core/skills/audience-research/references/sources.md#what-counts-as-reading",
+            "core/skills/audience-research/references/sources.md#the-reputation-walk",
+            "core/skills/audience-research/references/sources.md#review-mining-the-questions-to-ask-of-the-material",
+            "core/skills/audience-research/references/sources.md#by-business-type",
+            "core/skills/audience-research/references/sources.md#platform-limits",
+            "core/skills/audience-research/references/sources.md#privacy"
           ],
           "check": "Was every recorded line read on its own page or file, never a search snippet, quoted exactly with its source, and is every source that could not be reached named?",
           "evidence": "A sample of voc.md rows opened against their pages; the sources-walked table including the blocked ones.",
@@ -1102,7 +1127,9 @@
           "method": [
             "core/skills/competitor-ads/SKILL.md#2-pull-each-advertisers-active-ads",
             "core/skills/competitor-ads/references/reading-an-ad.md#the-measures-claude-workflows-review",
-            "core/skills/competitor-ads/SKILL.md#when-the-library-cannot-be-opened"
+            "core/skills/competitor-ads/SKILL.md#when-the-library-cannot-be-opened",
+            "core/skills/competitor-ads/references/reading-an-ad.md#model-from-the-right-advertisers-course-review-module-13",
+            "core/skills/competitor-ads/references/reading-an-ad.md#the-signals-and-what-they-do-not-mean"
           ],
           "check": "Is every measure Observed with a library link and the date seen, with an empty result retried once and counts marked as lower bounds where only search worked?",
           "evidence": "The library pages opened, or the plain statement that the library could not be opened and what was read instead.",
@@ -1114,7 +1141,8 @@
           "build": "A breakdown of each kept ad: hook as text, first frame and sound; style; message and proof; offer and ask; call-out; format.",
           "method": [
             "core/skills/competitor-ads/SKILL.md#3-read-the-ads-worth-keeping",
-            "core/skills/competitor-ads/references/reading-an-ad.md#what-counts-as-seen"
+            "core/skills/competitor-ads/references/reading-an-ad.md#what-counts-as-seen",
+            "core/skills/competitor-ads/references/reading-an-ad.md#breaking-down-one-ad"
           ],
           "check": "Is each kept ad broken down from what was actually seen, with every unwatched video marked not seen and nothing described from a thumbnail?",
           "evidence": "Each kept ad's page or screenshot, and its watched or not-seen field.",
@@ -1331,7 +1359,8 @@
           "build": "One ledger row per ad, created as planned: ID, tags, and one sentence saying what it tests that the others do not; one testing focus for the batch.",
           "method": [
             "core/skills/ad-strategy/SKILL.md#5-build-the-batch",
-            "core/skills/ad-strategy/references/test-design.md#what-each-batch-tests-the-ladder"
+            "core/skills/ad-strategy/references/test-design.md#what-each-batch-tests-the-ladder",
+            "core/skills/ad-strategy/references/test-design.md#batch-size-and-the-hold-rule"
           ],
           "check": "Does every row have an ID in the right form, every tag filled, and a reason no other row shares?",
           "evidence": "The rows read side by side; the plan's focus line.",
@@ -1344,7 +1373,13 @@
           "method": [
             "core/skills/ad-strategy/SKILL.md#6-design-the-test-from-this-offers-numbers",
             "core/skills/ad-strategy/references/test-design.md#time-to-a-confident-answer",
-            "core/skills/ad-strategy/references/test-design.md#the-rulebook-per-offer"
+            "core/skills/ad-strategy/references/test-design.md#the-rulebook-per-offer",
+            "core/skills/ad-strategy/references/test-design.md#the-bar-comes-from-the-offer-file",
+            "core/skills/ad-strategy/references/test-design.md#cadence",
+            "core/skills/ad-strategy/references/test-design.md#budget-stays-inside-authority",
+            "core/skills/ad-strategy/references/test-design.md#business-before-algorithm",
+            "core/skills/ad-strategy/references/test-design.md#very-low-volume",
+            "core/skills/ad-strategy/references/test-design.md#writing-the-plan-honestly"
           ],
           "check": "Do the bar, window, cadence, batch size and spend come from this offer's own numbers and ceilings, with volume sourced or stated once as an assumption?",
           "evidence": "The offer file's break-even with its working; the authority ceilings; the calendar; the arithmetic shown.",
@@ -1574,7 +1609,9 @@
           "build": "A written review in source-notes/, in our own words: why reviewed, what to retain, what not to import, where it conflicts.",
           "method": [
             "core/_system/CONVENTIONS.md#10-outside-sources",
-            "source-notes/README.md#adding-a-source"
+            "source-notes/README.md#adding-a-source",
+            "source-notes/README.md#format",
+            "source-notes/README.md#index"
           ],
           "check": "Is the review in our own words, with no raw transcript or course file stored, and is it indexed and recorded in PROVENANCE.md?",
           "evidence": "The review file, the index row and the provenance row.",
@@ -2031,7 +2068,8 @@
       ],
       "whole": {
         "method": [
-          "core/skills/ad-creative/SKILL.md#quality-gate"
+          "core/skills/ad-creative/SKILL.md#quality-gate",
+          "core/skills/ad-creative/references/claims-and-policy.md#the-check-report"
         ],
         "check": "Read placement by placement as the buyer will meet it: is it one job with nothing invented, and is the file complete to the schema?",
         "evidence": "The creative file read top to bottom; the ledger row moved to copy-ready and nothing else changed.",
@@ -2191,7 +2229,8 @@
       ],
       "whole": {
         "method": [
-          "core/skills/ad-creative/SKILL.md#quality-gate"
+          "core/skills/ad-creative/SKILL.md#quality-gate",
+          "core/skills/ad-creative/references/claims-and-policy.md#the-check-report"
         ],
         "check": "Does the finished ad, copy and image together in each placement, do the one job in its row and say only what the claims map allows?",
         "evidence": "The ad as a buyer sees it in each placement; the creative file's Checks; the ledger row.",
@@ -2384,7 +2423,8 @@
       ],
       "whole": {
         "method": [
-          "core/skills/ad-creative/SKILL.md#quality-gate"
+          "core/skills/ad-creative/SKILL.md#quality-gate",
+          "core/skills/ad-creative/references/claims-and-policy.md#the-check-report"
         ],
         "check": "Does the watched ad, with its copy in each placement, tell one connected story to the product and say only what the claims map allows?",
         "evidence": "Each exported version watched in full beside its copy.",
@@ -2600,7 +2640,15 @@
           "build": "The fields the remix changes, within the platform layer's lengths, and the claims map for anything new.",
           "method": [
             "core/skills/ad-creative/SKILL.md#4-develop-and-reject-concepts-then-write-the-copy",
-            "core/skills/ad-creative/references/claims-and-policy.md#the-gate"
+            "core/skills/ad-creative/references/claims-and-policy.md#the-gate",
+            "core/skills/ad-creative/references/copy-and-hooks.md#copy-principles",
+            "core/skills/ad-creative/references/copy-and-hooks.md#using-the-buyers-words",
+            "core/skills/ad-creative/references/copy-and-hooks.md#marked-blanks",
+            "core/skills/ad-creative/references/copy-and-hooks.md#copy-standard",
+            "core/skills/ad-creative/references/claims-and-policy.md#what-counts-as-a-claim",
+            "core/skills/ad-creative/references/claims-and-policy.md#personal-attributes",
+            "core/skills/ad-creative/references/claims-and-policy.md#restricted-categories",
+            "core/skills/ad-creative/references/claims-and-policy.md#required-strings"
           ],
           "check": "Is every new word true to the claims map, with recorded permission behind any testimonial, free of personal attributes and in the copy standard, with the fixed element unchanged?",
           "evidence": "The new fields read against the claims map and the proof table; the fixed element beside the original.",
@@ -2640,7 +2688,8 @@
       ],
       "whole": {
         "method": [
-          "core/skills/ad-creative/SKILL.md#quality-gate"
+          "core/skills/ad-creative/SKILL.md#quality-gate",
+          "core/skills/ad-creative/references/claims-and-policy.md#the-check-report"
         ],
         "check": "Would the result tell the business something about the one variable, with the proven element untouched?",
         "evidence": "The original and the remix read side by side.",
@@ -2912,7 +2961,9 @@
           "build": "The one status sent back to the platform, with the alternatives rejected and why.",
           "method": [
             "core/skills/ad-setup/SKILL.md#1-choose-the-signal",
-            "core/skills/ad-setup/references/signal-path.md#the-three-tests-a-candidate-signal-must-pass"
+            "core/skills/ad-setup/references/signal-path.md#the-three-tests-a-candidate-signal-must-pass",
+            "core/skills/ad-setup/references/signal-path.md#the-decision-table",
+            "core/skills/ad-setup/references/signal-path.md#volume"
           ],
           "check": "Is it the earliest status that marks a real buyer and arrives in time, with each rejected alternative named with its reason?",
           "evidence": "The offer file's result loop; the decision table; the pipeline's real timings from the business.",
@@ -2946,7 +2997,8 @@
           "name": "Choose the conversion location",
           "build": "Where the result happens (a page, a native form, a message thread, a call), with the reason.",
           "method": [
-            "core/skills/ad-setup/SKILL.md#3-choose-the-conversion-location-as-a-test"
+            "core/skills/ad-setup/SKILL.md#3-choose-the-conversion-location-as-a-test",
+            "core/skills/ad-setup/references/signal-path.md#conversion-location-as-a-test"
           ],
           "check": "Is the choice stated with its reason and treated as a test the results will judge?",
           "evidence": "The platform file's conversion-location line.",
@@ -2980,7 +3032,8 @@
           "name": "Record the baseline and the change list",
           "build": "The platform file: account identifier, signal and test, category check, baseline, and the numbered change list a launch would carry out.",
           "method": [
-            "core/skills/ad-setup/SKILL.md#6-record-the-baseline-and-the-change-list"
+            "core/skills/ad-setup/SKILL.md#6-record-the-baseline-and-the-change-list",
+            "core/skills/ad-setup/references/signal-path.md#what-never-goes-in-the-platform-file"
           ],
           "check": "Could ad-launch or a person carry out each numbered step from its before and after, creating nothing active?",
           "evidence": "The change list read step by step.",
@@ -3143,7 +3196,8 @@
           "build": "Each of the eight gates named clear or open: authority, level, approval, measurable result, finished ads, category, spend, the ID thread.",
           "method": [
             "core/skills/ad-launch/SKILL.md#the-gates",
-            "core/skills/ad-launch/references/launch-sequence.md#checking-each-gate"
+            "core/skills/ad-launch/references/launch-sequence.md#checking-each-gate",
+            "core/skills/ad-launch/references/launch-sequence.md#account-protection"
           ],
           "check": "Is each of the eight gates named clear or open, read from the files, with the open ones listed by number?",
           "evidence": "For each gate, the line that settles it: authority.md, the offer file, the platform file's result test, the creative files' verdicts, the ledger, the calendar. Then `all clear`, or `open: <numbers>` with what clears each and who.",
@@ -3155,7 +3209,8 @@
           "build": "Every object to create or change, in order, with settings in plain words and before and after values.",
           "method": [
             "core/skills/ad-launch/SKILL.md#1-build-the-change-list",
-            "core/skills/ad-launch/references/launch-sequence.md#the-dry-run"
+            "core/skills/ad-launch/references/launch-sequence.md#the-dry-run",
+            "core/skills/ad-launch/references/launch-sequence.md#introducing-new-ads-into-a-live-set"
           ],
           "check": "Is every object listed in order, created paused, named by ID with the ID on its link, each with the platform layer's call and that call's status, and the plan's safe-to-bold mix kept?",
           "evidence": "The list against the platform file's change list, the test plan's batch and the platform layer's action map; any budget in plain money beside the number the tool takes; the preview step named with who can run it.",
@@ -3201,7 +3256,8 @@
           "build": "The approval line in the approvals log, in the approver's words.",
           "method": [
             "core/skills/ad-launch/SKILL.md#5-record-the-approval-then-activate",
-            "core/skills/ad-launch/references/launch-sequence.md#what-counts-as-an-approval"
+            "core/skills/ad-launch/references/launch-sequence.md#what-counts-as-an-approval",
+            "core/skills/ad-launch/references/launch-sequence.md#restricted-categories-at-any-level"
           ],
           "check": "Is there a line in the approvals log from someone who can approve, covering exactly these ads, dated, in their words, written before any activation?",
           "evidence": "The approvals log line.",
@@ -3419,7 +3475,9 @@
           "build": "An emergency pause under the pre-approved stop, a prepared pause list with a question, or nothing.",
           "method": [
             "core/skills/ad-manage/SKILL.md#watch-daily",
-            "core/_system/spend-authority.md#emergency-stop"
+            "core/_system/spend-authority.md#emergency-stop",
+            "core/skills/ad-manage/references/watch-and-sessions.md#what-each-level-permits-here",
+            "core/skills/ad-manage/references/watch-and-sessions.md#when-no-tool-is-connected"
           ],
           "check": "Was anything changed only because an emergency condition was met and the emergency stop is pre-approved, with everything else left for the session?",
           "evidence": "The emergency-stop box in authority.md; the platform's confirmation of the pause, or the entry marked not carried out.",
@@ -3614,7 +3672,8 @@
           "build": "Each change carried out and confirmed, one entry each with its undo; ledger rows moved; the last known good written.",
           "method": [
             "core/skills/ad-manage/SKILL.md#session-scheduled",
-            "core/skills/ad-manage/references/watch-and-sessions.md#when-no-tool-is-connected"
+            "core/skills/ad-manage/references/watch-and-sessions.md#when-no-tool-is-connected",
+            "core/skills/ad-manage/references/watch-and-sessions.md#what-each-level-permits-here"
           ],
           "check": "Did the platform confirm each change, and does each have an entry with its undo, with the last known good updated?",
           "evidence": "The platform's confirmations; the entries in ads/changes/.",
@@ -3763,7 +3822,9 @@
           "name": "Revert",
           "build": "The revert carried out and confirmed.",
           "method": [
-            "core/_system/spend-authority.md#rollback"
+            "core/_system/spend-authority.md#rollback",
+            "core/skills/ad-manage/references/watch-and-sessions.md#what-each-level-permits-here",
+            "core/skills/ad-manage/references/watch-and-sessions.md#when-no-tool-is-connected"
           ],
           "check": "Did the platform confirm the revert, under the level or an approval?",
           "evidence": "The platform's confirmation.",
@@ -4028,7 +4089,10 @@
           "name": "Explain with the secondary metrics",
           "build": "What the hook rate, click rate, landing views and frequency suggest about why.",
           "method": [
-            "core/skills/ad-review/SKILL.md#3-explain-with-the-secondary-metrics"
+            "core/skills/ad-review/SKILL.md#3-explain-with-the-secondary-metrics",
+            "core/skills/ad-review/references/reading-results.md#explaining-metrics-course-review-174-to-176",
+            "core/skills/ad-review/references/reading-results.md#spend-against-results-ecommerce-alley-playbook",
+            "core/skills/ad-review/references/reading-results.md#funnel-check-for-a-direct-online-sale-ecommerce-alley-playbook"
           ],
           "check": "Is every secondary-metric reading labelled as an explanation, never as the verdict?",
           "evidence": "The Explained, not decided section.",
@@ -4051,7 +4115,8 @@
           "name": "Outside events before blame",
           "build": "The change log, the calendar and anything the business names, for the window.",
           "method": [
-            "core/skills/ad-review/SKILL.md#5-outside-events-before-blame"
+            "core/skills/ad-review/SKILL.md#5-outside-events-before-blame",
+            "core/skills/ad-review/references/reading-results.md#outside-events"
           ],
           "check": "Were the change log and the calendar checked before any change was blamed or any ad credited?",
           "evidence": "The entries and events in the window, listed.",

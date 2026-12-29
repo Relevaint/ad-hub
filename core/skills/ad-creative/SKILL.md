@@ -61,15 +61,15 @@ gated on proof.
 
 ## Work order
 
-Get the work order for the output before starting, and work it one layer at a time under
-[staged work](../../_system/staged-work.md):
+Get the work order for the output before starting. It says what to read now, what waits
+for its layer, and the layers in order; [staged work](../../_system/staged-work.md) has
+the rules.
 
 ```
 node <hub>/core/_system/scripts/workorder.mjs --for "<the request>"
 ```
 
-or open it from [work-orders/](../../../work-orders/README.md). Open each layer with
-`--layer` as it is reached; each points at a section below. This skill owns `ad-batch`, `ad-concepts`, `ad-copy`, `static-ad`, `video-ad`, `ad-remix`, `claims-check`. A video also follows the parts in [references/video-build.md](references/video-build.md).
+This skill owns `ad-batch`, `ad-concepts`, `ad-copy`, `static-ad`, `video-ad`, `ad-remix`, `claims-check`. A video also follows the parts in [references/video-build.md](references/video-build.md).
 
 ## Modes
 
@@ -91,9 +91,10 @@ or open it from [work-orders/](../../../work-orders/README.md). Open each layer 
 
 ## Method
 
-Read `references/creative-passes.md`, `references/opening-dynamics.md`,
+The method lives in `references/creative-passes.md`, `references/opening-dynamics.md`,
 `references/copy-and-hooks.md`, `references/composition-review.md` and
-`references/claims-and-policy.md` before drafting.
+`references/claims-and-policy.md`. The work order's layers bring in each section as it
+is reached; nothing is drafted ahead of the pass that governs it.
 The required sequence is fundamentals -> premises -> independent casting/treatment ->
 visual stop -> connected hook/turn/offer -> adversarial concept review -> authorized
 production/render review. Each pass produces a short decision record and has a return

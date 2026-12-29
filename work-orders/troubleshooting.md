@@ -7,14 +7,19 @@
 **Owner:** `ad-manage` (Troubleshooting)
 **Live account:** reads only; any fix goes through a session or its owning skill
 
-Build this one layer at a time, in order, under [staged work](../core/_system/staged-work.md). For each layer: build that layer only, answer its check from the evidence named, write its line in the layer record, then move on. Do not draft the finished output first and check it afterward.
+Work it one layer at a time, under [staged work](../core/_system/staged-work.md).
 
-## Load first
+## Read now
 
 1. [core/skills/ad-manage/SKILL.md](../core/skills/ad-manage/SKILL.md)
-2. [core/skills/ad-manage/references/watch-and-sessions.md](../core/skills/ad-manage/references/watch-and-sessions.md)
 
-Also, when it applies:
+## Read at the layer that names it
+
+Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
+
+- [core/skills/ad-manage/references/watch-and-sessions.md](../core/skills/ad-manage/references/watch-and-sessions.md)
+
+## Read only when it applies
 
 - the business runs on Meta, before any account read: [meta-system/SKILL.md](../meta-system/SKILL.md)
 
