@@ -14,12 +14,8 @@ Work it one layer at a time, under [staged work](../core/_system/staged-work.md)
 ## Read now
 
 1. [core/skills/ad-creative/SKILL.md](../core/skills/ad-creative/SKILL.md)
-2. [core/skills/ad-creative/references/opening-dynamics.md](../core/skills/ad-creative/references/opening-dynamics.md)
-3. [core/skills/ad-creative/references/copy-and-hooks.md](../core/skills/ad-creative/references/copy-and-hooks.md)
-4. [core/skills/ad-creative/references/composition-review.md](../core/skills/ad-creative/references/composition-review.md)
-5. [core/skills/ad-creative/references/claims-and-policy.md](../core/skills/ad-creative/references/claims-and-policy.md)
-6. [core/_system/schemas/creative.md](../core/_system/schemas/creative.md)
-7. [core/_system/schemas/ledger-row.md](../core/_system/schemas/ledger-row.md)
+2. [core/_system/schemas/creative.md](../core/_system/schemas/creative.md)
+3. [core/_system/schemas/ledger-row.md](../core/_system/schemas/ledger-row.md)
 
 ## Read at the layer that names it
 

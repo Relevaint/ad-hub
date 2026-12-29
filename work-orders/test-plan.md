@@ -13,16 +13,16 @@ Work it one layer at a time, under [staged work](../core/_system/staged-work.md)
 ## Read now
 
 1. [core/skills/ad-strategy/SKILL.md](../core/skills/ad-strategy/SKILL.md)
-2. [core/skills/ad-strategy/references/plays.md](../core/skills/ad-strategy/references/plays.md)
-3. [core/_system/schemas/diagnosis.md](../core/_system/schemas/diagnosis.md)
-4. [core/_system/schemas/test-plan.md](../core/_system/schemas/test-plan.md)
-5. [core/_system/schemas/ledger-row.md](../core/_system/schemas/ledger-row.md)
+2. [core/_system/schemas/diagnosis.md](../core/_system/schemas/diagnosis.md)
+3. [core/_system/schemas/test-plan.md](../core/_system/schemas/test-plan.md)
+4. [core/_system/schemas/ledger-row.md](../core/_system/schemas/ledger-row.md)
 
 ## Read at the layer that names it
 
 Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
 
 - [core/skills/ad-strategy/references/test-design.md](../core/skills/ad-strategy/references/test-design.md)
+- [core/skills/ad-strategy/references/plays.md](../core/skills/ad-strategy/references/plays.md)
 
 ## Needs
 
@@ -58,7 +58,7 @@ Not up front. Each layer names the section it needs, and `--layer` prints that s
 ### 4. Choose the plays (`plays`)
 
 - **Build:** The plays to test, each with its one-sentence reason, inside the risk budget.
-- **Method:** [ad-strategy/SKILL.md, "4 choose the plays"](../core/skills/ad-strategy/SKILL.md#4-choose-the-plays); [ad-strategy/references/test-design.md, "mix and risk"](../core/skills/ad-strategy/references/test-design.md#mix-and-risk)
+- **Method:** [ad-strategy/SKILL.md, "4 choose the plays"](../core/skills/ad-strategy/SKILL.md#4-choose-the-plays); [ad-strategy/references/test-design.md, "mix and risk"](../core/skills/ad-strategy/references/test-design.md#mix-and-risk); [ad-strategy/references/plays.md](../core/skills/ad-strategy/references/plays.md)
 - **Check:** Can each play's reason be said in one sentence for this offer, inside the risk budget, with none picked against a learning?
 - **Evidence:** The plays library rows, the authority file's risk budget, the learnings.
 - **If it fails:** Drop the play, or give it the new angle a failed learning asks for.
