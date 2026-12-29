@@ -45,7 +45,7 @@ Not up front. Each layer names the section it needs, and `--layer` prints that s
 
 - **Build:** Each claim mapped to a proof row, Owner-confirmed or Observed with its source, or flagged.
 - **Method:** [ad-creative/references/claims-and-policy.md, "the gate"](../core/skills/ad-creative/references/claims-and-policy.md#the-gate)
-- **Check:** Does each claim point at a row in the offer's proof table, with testimonials and customer stories showing recorded permission?
+- **Check:** Does each claim point at a row in the offer's proof table?
 - **Evidence:** The offer file's proof table.
 - **If it fails:** Flag the claim as unsupported. Do not create a proof row; proof is the business's to supply.
 

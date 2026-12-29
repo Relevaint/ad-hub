@@ -62,7 +62,7 @@ skipped layer visible to the agent itself and to whoever reads the result.
   your hands is made before delivery: a review with no second reviewer is done in a
   separate pass and passes as a self-review.
 - **Naming a gap is a pass.** A layer whose job is to find out whether something is
-  there (a result source, a second set of numbers, permission to quote a review) passes
+  there (a result source, a second set of numbers) passes
   when it records the gap plainly with who clears it. Writing as if the thing were
   there is the fail.
 - **A part passing does not pass its parent.** A good hook and a good product shot can tell

@@ -522,7 +522,7 @@ test("work orders: a layer record with a skipped layer, an empty pass or an over
     row("3 cast-treatment", "pass", "hands-only against illustrated planner; hands chosen for recognition"),
     row("4 visual-stop", "fail, then pass", "frost-bitten seedlings frame read with copy hidden", "returned to premises; replaced the generic garden shot"),
     row("5 connection", "pass", "sequence read start to end: the planner answers the frost loss"),
-    row("6 claims", "pass", "claims map against proof rows 1 and 3; the review withheld, no permission on record"),
+    row("6 claims", "pass", "claims map against proof rows 1 and 3; the review row read on the proof table"),
     row("7 review", "pass", "self-review; Hook 4, Glance 4, One job 4, Proof 3"),
     row("8 copy", "pass", "each field read against the claims map; no required strings for this offer"),
     row("9 destination", "not checked", "the page is not reachable from here; the operator can open it"),

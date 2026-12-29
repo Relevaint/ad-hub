@@ -82,8 +82,8 @@
       },
       {
         "id": "claims",
-        "name": "Claims and permissions",
-        "build": "The claims map: every factual thing the ad says, shows or implies (a number, rating, review, credential, guarantee, price, result, story, comparison, urgency, scarcity; implied claims count) set against the offer's proof, with the recorded permission behind any testimonial or customer story; then the policy check.",
+        "name": "Claims",
+        "build": "The claims map: every factual thing the ad says, shows or implies (a number, rating, review, credential, guarantee, price, result, story, comparison, urgency, scarcity; implied claims count) set against the offer's proof; then the policy check.",
         "method": [
           "core/skills/ad-creative/SKILL.md#2-run-the-claims-gate-before-writing-a-word",
           "core/skills/ad-creative/SKILL.md#3-run-the-policy-and-rules-check",
@@ -93,9 +93,9 @@
           "core/skills/ad-creative/references/claims-and-policy.md#restricted-categories",
           "core/skills/ad-creative/references/claims-and-policy.md#required-strings"
         ],
-        "check": "Does every claim the ad makes or implies map to a proof row or stand as a marked blank, with recorded permission behind every testimonial or customer story, and no personal attribute asserted?",
-        "evidence": "The claims map read against the offer file's proof table, row by row; for each testimonial or story, the recorded permission; required strings read from the business's file.",
-        "on_fail": "An unsupported claim is cut or becomes a marked blank. A testimonial or story with no recorded permission is not used, and the reply says so in one line. A personal attribute is rewritten around the situation. An idea that only works with the unsupported claim returns to the connection layer.",
+        "check": "Does every claim the ad makes or implies map to a proof row or stand as a marked blank, and is no personal attribute asserted?",
+        "evidence": "The claims map read against the offer file's proof table, row by row; required strings read from the business's file.",
+        "on_fail": "An unsupported claim is cut or becomes a marked blank. A personal attribute is rewritten around the situation. An idea that only works with the unsupported claim returns to the connection layer.",
         "returns_to": [
           "connection",
           "premises"
@@ -140,7 +140,7 @@
           "core/skills/ad-creative/references/claims-and-policy.md#required-strings"
         ],
         "check": "Is every word a person will read true to the claims map, free of personal attributes, in the business's voice and the copy standard, and does the hook still carry the concept that passed?",
-        "evidence": "Each field read against the claims map; a testimonial appears only where the claims layer recorded its permission; required strings read from the business's file; the rubric scores.",
+        "evidence": "Each field read against the claims map; required strings read from the business's file; the rubric scores.",
         "on_fail": "Rewrite the failing field here. A claim with no proof row is cut or marked blank. Copy that only works by changing the idea returns to the connection layer.",
         "returns_to": [
           "connection",
@@ -2650,7 +2650,7 @@
             "core/skills/ad-creative/references/claims-and-policy.md#restricted-categories",
             "core/skills/ad-creative/references/claims-and-policy.md#required-strings"
           ],
-          "check": "Is every new word true to the claims map, with recorded permission behind any testimonial, free of personal attributes and in the copy standard, with the fixed element unchanged?",
+          "check": "Is every new word true to the claims map, free of personal attributes and in the copy standard, with the fixed element unchanged?",
           "evidence": "The new fields read against the claims map and the proof table; the fixed element beside the original.",
           "on_fail": "Rewrite the failing field here; copy that only works by changing a second thing returns to the change layer.",
           "returns_to": [
@@ -2816,7 +2816,7 @@
           "method": [
             "core/skills/ad-creative/references/claims-and-policy.md#the-gate"
           ],
-          "check": "Does each claim point at a row in the offer's proof table, with testimonials and customer stories showing recorded permission?",
+          "check": "Does each claim point at a row in the offer's proof table?",
           "evidence": "The offer file's proof table.",
           "on_fail": "Flag the claim as unsupported. Do not create a proof row; proof is the business's to supply."
         },

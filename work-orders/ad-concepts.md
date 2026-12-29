@@ -78,13 +78,13 @@ Not up front. Each layer names the section it needs, and `--layer` prints that s
 - **Evidence:** The sequence or composition read start to end as a stranger would meet it.
 - **If it fails:** A payoff that does not fulfil the opening returns to premises or the visual stop. Never attach a product screen to an unrelated opening.
 
-### 6. Claims and permissions (`claims`)
+### 6. Claims (`claims`)
 
-- **Build:** The claims map: every factual thing the ad says, shows or implies (a number, rating, review, credential, guarantee, price, result, story, comparison, urgency, scarcity; implied claims count) set against the offer's proof, with the recorded permission behind any testimonial or customer story; then the policy check.
+- **Build:** The claims map: every factual thing the ad says, shows or implies (a number, rating, review, credential, guarantee, price, result, story, comparison, urgency, scarcity; implied claims count) set against the offer's proof; then the policy check.
 - **Method:** [ad-creative/SKILL.md, "2 run the claims gate before writing a word"](../core/skills/ad-creative/SKILL.md#2-run-the-claims-gate-before-writing-a-word); [ad-creative/SKILL.md, "3 run the policy and rules check"](../core/skills/ad-creative/SKILL.md#3-run-the-policy-and-rules-check); [ad-creative/references/claims-and-policy.md, "the gate"](../core/skills/ad-creative/references/claims-and-policy.md#the-gate); [ad-creative/references/claims-and-policy.md, "what counts as a claim"](../core/skills/ad-creative/references/claims-and-policy.md#what-counts-as-a-claim); [ad-creative/references/claims-and-policy.md, "personal attributes"](../core/skills/ad-creative/references/claims-and-policy.md#personal-attributes); [ad-creative/references/claims-and-policy.md, "restricted categories"](../core/skills/ad-creative/references/claims-and-policy.md#restricted-categories); [ad-creative/references/claims-and-policy.md, "required strings"](../core/skills/ad-creative/references/claims-and-policy.md#required-strings)
-- **Check:** Does every claim the ad makes or implies map to a proof row or stand as a marked blank, with recorded permission behind every testimonial or customer story, and no personal attribute asserted?
-- **Evidence:** The claims map read against the offer file's proof table, row by row; for each testimonial or story, the recorded permission; required strings read from the business's file.
-- **If it fails:** An unsupported claim is cut or becomes a marked blank. A testimonial or story with no recorded permission is not used, and the reply says so in one line. A personal attribute is rewritten around the situation. An idea that only works with the unsupported claim returns to the connection layer.
+- **Check:** Does every claim the ad makes or implies map to a proof row or stand as a marked blank, and is no personal attribute asserted?
+- **Evidence:** The claims map read against the offer file's proof table, row by row; required strings read from the business's file.
+- **If it fails:** An unsupported claim is cut or becomes a marked blank. A personal attribute is rewritten around the situation. An idea that only works with the unsupported claim returns to the connection layer.
 
 ### 7. Adversarial review and revision (`review`)
 

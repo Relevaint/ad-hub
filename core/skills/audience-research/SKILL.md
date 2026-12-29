@@ -97,8 +97,7 @@ Record verbatim lines into `research/voc.md` as you go, one row per line, each w
 its source, date, link or file, and an ID. Record only what you read. A search result
 snippet is a lead to a page, not a quote, until the page is opened; a line read on the
 page is quoted exactly, with its link. Private material the business holds (emails, call
-notes) is marked as held by the business: fine for research, usable in an ad only once
-the business clears it in the offer's proof table.
+notes) is marked as held by the business.
 
 Tag each line with what it shows: trigger (what set them looking), desire, objection,
 complaint, praise, alternative (what they compared or used before), phrase (a striking

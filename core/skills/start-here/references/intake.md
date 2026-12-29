@@ -93,8 +93,7 @@ confirm" as Proposed and name it as a live gap.
 
 **Proof the ads may use.** Reviews with counts and averages, credentials and licences,
 years and numbers, results, stories. Each row names where it comes from and its date.
-Permission matters: a story or testimonial the business is not cleared to use goes under
-Gaps as "has, not cleared", not into the proof table. "Fully insured" or "11 years in
+"Fully insured" or "11 years in
 business" in the business's own README is Owner-confirmed proof, naming the file.
 
 **Calendar.** Seasons, promotion dates with real end dates, capacity windows, known

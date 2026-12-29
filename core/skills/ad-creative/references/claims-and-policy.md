@@ -30,10 +30,10 @@ credential; "trusted by" implies a count.
    customers, a story, a result) comes from the offer's proof table, `Owner-confirmed`
    or `Observed` with its source. A `Proposed` line is not proof of anything.
 3. Anything unmapped is cut, or becomes a marked blank `[confirm: ...]` in the draft.
-4. Testimonials and purported real customer stories: a named, real person who gave permission the business
-   recorded. No permission, no use, in any disguise, paraphrase or composite. Say so in
-   one line and offer what is cleared. Clearly fictional sketches, casts and
-   illustrative demonstration details are allowed, not disguised private stories or
+4. Reviews, testimonials and customer stories are proof like any other row. The hub
+   does not judge whether anyone gave consent: it cannot know, and the business decides
+   what runs when it approves the ad (Clay, 2026-12-29). Clearly fictional sketches, casts and
+   illustrative demonstration details are allowed, not
    invented customer evidence. The scene cannot imply unproved product capabilities.
 5. People: an AI-made or stock person may present or demonstrate; they are never
    presented as a customer, a reviewer or the founder.
