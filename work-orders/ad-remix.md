@@ -13,16 +13,16 @@ Work it one layer at a time, under [staged work](../core/_system/staged-work.md)
 ## Read now
 
 1. [core/skills/ad-creative/SKILL.md](../core/skills/ad-creative/SKILL.md)
-2. [core/skills/ad-creative/references/opening-dynamics.md](../core/skills/ad-creative/references/opening-dynamics.md)
-3. [core/skills/ad-creative/references/composition-review.md](../core/skills/ad-creative/references/composition-review.md)
-4. [core/_system/schemas/creative.md](../core/_system/schemas/creative.md)
+2. [core/_system/schemas/creative.md](../core/_system/schemas/creative.md)
 
 ## Read at the layer that names it
 
 Not up front. Each layer names the section it needs, and `--layer` prints that section. Where one of these files says to load it before starting, this is how.
 
 - [core/skills/ad-creative/references/creative-passes.md](../core/skills/ad-creative/references/creative-passes.md)
+- [core/skills/ad-creative/references/opening-dynamics.md](../core/skills/ad-creative/references/opening-dynamics.md)
 - [core/skills/ad-creative/references/copy-and-hooks.md](../core/skills/ad-creative/references/copy-and-hooks.md)
+- [core/skills/ad-creative/references/composition-review.md](../core/skills/ad-creative/references/composition-review.md)
 - [core/skills/ad-creative/references/claims-and-policy.md](../core/skills/ad-creative/references/claims-and-policy.md)
 
 ## Read only when it applies
@@ -47,7 +47,7 @@ Not up front. Each layer names the section it needs, and `--layer` prints that s
 ### 2. Develop the change (`change`)
 
 - **Build:** The new hooks or the new body, as real alternatives on the one variable.
-- **Method:** [ad-creative/references/creative-passes.md, "pass 2 premises not polished headlines"](../core/skills/ad-creative/references/creative-passes.md#pass-2-premises-not-polished-headlines); [ad-creative/references/creative-passes.md, "pass 4 build the visual stop"](../core/skills/ad-creative/references/creative-passes.md#pass-4-build-the-visual-stop); [ad-creative/references/creative-passes.md, "pass 5 connect opening turn payoff and action"](../core/skills/ad-creative/references/creative-passes.md#pass-5-connect-opening-turn-payoff-and-action)
+- **Method:** [ad-creative/references/creative-passes.md, "pass 2 premises not polished headlines"](../core/skills/ad-creative/references/creative-passes.md#pass-2-premises-not-polished-headlines); [ad-creative/references/creative-passes.md, "pass 4 build the visual stop"](../core/skills/ad-creative/references/creative-passes.md#pass-4-build-the-visual-stop); [ad-creative/references/creative-passes.md, "pass 5 connect opening turn payoff and action"](../core/skills/ad-creative/references/creative-passes.md#pass-5-connect-opening-turn-payoff-and-action); [ad-creative/references/opening-dynamics.md, "the table awareness decides the opening"](../core/skills/ad-creative/references/opening-dynamics.md#the-table-awareness-decides-the-opening); [ad-creative/references/opening-dynamics.md, "the mechanism catalog"](../core/skills/ad-creative/references/opening-dynamics.md#the-mechanism-catalog); [ad-creative/references/opening-dynamics.md, "the stop test and the promise"](../core/skills/ad-creative/references/opening-dynamics.md#the-stop-test-and-the-promise)
 - **Check:** Is each variant a different approach on the one variable rather than a rewording, and does it still connect to the fixed element's promise and payoff?
 - **Evidence:** The variants beside the fixed element, read as whole ads.
 - **If it fails:** Write new variants here. A change that breaks the connection is dropped. With no readable fixed element this layer is not checked.
@@ -55,7 +55,7 @@ Not up front. Each layer names the section it needs, and `--layer` prints that s
 ### 3. Review the whole ad (`review`)
 
 - **Build:** The adversarial review of each remixed ad, fixed element and change together.
-- **Method:** [ad-creative/references/creative-passes.md, "pass 6 adversarial concept review then revision"](../core/skills/ad-creative/references/creative-passes.md#pass-6-adversarial-concept-review-then-revision)
+- **Method:** [ad-creative/references/creative-passes.md, "pass 6 adversarial concept review then revision"](../core/skills/ad-creative/references/creative-passes.md#pass-6-adversarial-concept-review-then-revision); [ad-creative/references/copy-and-hooks.md, "the rubric"](../core/skills/ad-creative/references/copy-and-hooks.md#the-rubric)
 - **Check:** Does the whole ad pass every gate, and is the experiment still the one the row describes?
 - **Evidence:** The verdicts with reasons; the row's sentence against what was made.
 - **If it fails:** Return to the change layer. A second variable that crept in is removed. With no readable fixed element this layer is not checked.
@@ -63,7 +63,7 @@ Not up front. Each layer names the section it needs, and `--layer` prints that s
 ### 4. Copy per placement (`copy`)
 
 - **Build:** The fields the remix changes, within the platform layer's lengths, and the claims map for anything new.
-- **Method:** [ad-creative/SKILL.md, "4 develop and reject concepts then write the copy"](../core/skills/ad-creative/SKILL.md#4-develop-and-reject-concepts-then-write-the-copy); [ad-creative/references/claims-and-policy.md, "the gate"](../core/skills/ad-creative/references/claims-and-policy.md#the-gate); [ad-creative/references/copy-and-hooks.md, "copy principles"](../core/skills/ad-creative/references/copy-and-hooks.md#copy-principles); [ad-creative/references/copy-and-hooks.md, "using the buyers words"](../core/skills/ad-creative/references/copy-and-hooks.md#using-the-buyers-words); [ad-creative/references/copy-and-hooks.md, "marked blanks"](../core/skills/ad-creative/references/copy-and-hooks.md#marked-blanks); [ad-creative/references/copy-and-hooks.md, "copy standard"](../core/skills/ad-creative/references/copy-and-hooks.md#copy-standard); [ad-creative/references/claims-and-policy.md, "what counts as a claim"](../core/skills/ad-creative/references/claims-and-policy.md#what-counts-as-a-claim); [ad-creative/references/claims-and-policy.md, "personal attributes"](../core/skills/ad-creative/references/claims-and-policy.md#personal-attributes); [ad-creative/references/claims-and-policy.md, "restricted categories"](../core/skills/ad-creative/references/claims-and-policy.md#restricted-categories); [ad-creative/references/claims-and-policy.md, "required strings"](../core/skills/ad-creative/references/claims-and-policy.md#required-strings)
+- **Method:** [ad-creative/SKILL.md, "4 develop and reject concepts then write the copy"](../core/skills/ad-creative/SKILL.md#4-develop-and-reject-concepts-then-write-the-copy); [ad-creative/references/claims-and-policy.md, "the gate"](../core/skills/ad-creative/references/claims-and-policy.md#the-gate); [ad-creative/references/copy-and-hooks.md, "copy principles"](../core/skills/ad-creative/references/copy-and-hooks.md#copy-principles); [ad-creative/references/copy-and-hooks.md, "using the buyers words"](../core/skills/ad-creative/references/copy-and-hooks.md#using-the-buyers-words); [ad-creative/references/copy-and-hooks.md, "marked blanks"](../core/skills/ad-creative/references/copy-and-hooks.md#marked-blanks); [ad-creative/references/copy-and-hooks.md, "copy standard"](../core/skills/ad-creative/references/copy-and-hooks.md#copy-standard); [ad-creative/references/claims-and-policy.md, "what counts as a claim"](../core/skills/ad-creative/references/claims-and-policy.md#what-counts-as-a-claim); [ad-creative/references/claims-and-policy.md, "personal attributes"](../core/skills/ad-creative/references/claims-and-policy.md#personal-attributes); [ad-creative/references/claims-and-policy.md, "restricted categories"](../core/skills/ad-creative/references/claims-and-policy.md#restricted-categories); [ad-creative/references/claims-and-policy.md, "required strings"](../core/skills/ad-creative/references/claims-and-policy.md#required-strings); [ad-creative/references/copy-and-hooks.md, "the hook"](../core/skills/ad-creative/references/copy-and-hooks.md#the-hook)
 - **Check:** Is every new word true to the claims map, free of personal attributes and in the copy standard, with the fixed element unchanged?
 - **Evidence:** The new fields read against the claims map and the proof table; the fixed element beside the original.
 - **If it fails:** Rewrite the failing field here; copy that only works by changing a second thing returns to the change layer.
@@ -79,7 +79,7 @@ Not up front. Each layer names the section it needs, and `--layer` prints that s
 ### 6. Render review (`render-review`)
 
 - **Build:** An inspection of each new file at the size it will be seen.
-- **Method:** [ad-creative/SKILL.md, "6 inspect the render"](../core/skills/ad-creative/SKILL.md#6-inspect-the-render)
+- **Method:** [ad-creative/SKILL.md, "6 inspect the render"](../core/skills/ad-creative/SKILL.md#6-inspect-the-render); [ad-creative/references/composition-review.md, "make and challenge the hierarchy"](../core/skills/ad-creative/references/composition-review.md#make-and-challenge-the-hierarchy); [ad-creative/references/composition-review.md, "learn from paired images without copying them"](../core/skills/ad-creative/references/composition-review.md#learn-from-paired-images-without-copying-them)
 - **Check:** At delivery size, does each new asset read clearly, keep the proven element intact and show only the gated claims?
 - **Evidence:** The actual file viewed or played at delivery size beside the original.
 - **If it fails:** Repair and inspect again, three cycles at most; a file that cannot be opened here is not checked and the row stays copy-ready.

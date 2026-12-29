@@ -1347,7 +1347,8 @@
           "build": "The plays to test, each with its one-sentence reason, inside the risk budget.",
           "method": [
             "core/skills/ad-strategy/SKILL.md#4-choose-the-plays",
-            "core/skills/ad-strategy/references/test-design.md#mix-and-risk"
+            "core/skills/ad-strategy/references/test-design.md#mix-and-risk",
+            "core/skills/ad-strategy/references/plays.md"
           ],
           "check": "Can each play's reason be said in one sentence for this offer, inside the risk budget, with none picked against a learning?",
           "evidence": "The plays library rows, the authority file's risk budget, the learnings.",
@@ -1697,10 +1698,6 @@
       "load": [
         "core/skills/ad-creative/SKILL.md",
         "core/skills/ad-creative/references/creative-passes.md",
-        "core/skills/ad-creative/references/opening-dynamics.md",
-        "core/skills/ad-creative/references/copy-and-hooks.md",
-        "core/skills/ad-creative/references/composition-review.md",
-        "core/skills/ad-creative/references/claims-and-policy.md",
         "core/_system/schemas/creative.md",
         "core/_system/schemas/ledger-row.md"
       ],
@@ -2614,7 +2611,10 @@
           "method": [
             "core/skills/ad-creative/references/creative-passes.md#pass-2-premises-not-polished-headlines",
             "core/skills/ad-creative/references/creative-passes.md#pass-4-build-the-visual-stop",
-            "core/skills/ad-creative/references/creative-passes.md#pass-5-connect-opening-turn-payoff-and-action"
+            "core/skills/ad-creative/references/creative-passes.md#pass-5-connect-opening-turn-payoff-and-action",
+            "core/skills/ad-creative/references/opening-dynamics.md#the-table-awareness-decides-the-opening",
+            "core/skills/ad-creative/references/opening-dynamics.md#the-mechanism-catalog",
+            "core/skills/ad-creative/references/opening-dynamics.md#the-stop-test-and-the-promise"
           ],
           "check": "Is each variant a different approach on the one variable rather than a rewording, and does it still connect to the fixed element's promise and payoff?",
           "evidence": "The variants beside the fixed element, read as whole ads.",
@@ -2625,7 +2625,8 @@
           "name": "Review the whole ad",
           "build": "The adversarial review of each remixed ad, fixed element and change together.",
           "method": [
-            "core/skills/ad-creative/references/creative-passes.md#pass-6-adversarial-concept-review-then-revision"
+            "core/skills/ad-creative/references/creative-passes.md#pass-6-adversarial-concept-review-then-revision",
+            "core/skills/ad-creative/references/copy-and-hooks.md#the-rubric"
           ],
           "check": "Does the whole ad pass every gate, and is the experiment still the one the row describes?",
           "evidence": "The verdicts with reasons; the row's sentence against what was made.",
@@ -2648,7 +2649,8 @@
             "core/skills/ad-creative/references/claims-and-policy.md#what-counts-as-a-claim",
             "core/skills/ad-creative/references/claims-and-policy.md#personal-attributes",
             "core/skills/ad-creative/references/claims-and-policy.md#restricted-categories",
-            "core/skills/ad-creative/references/claims-and-policy.md#required-strings"
+            "core/skills/ad-creative/references/claims-and-policy.md#required-strings",
+            "core/skills/ad-creative/references/copy-and-hooks.md#the-hook"
           ],
           "check": "Is every new word true to the claims map, free of personal attributes and in the copy standard, with the fixed element unchanged?",
           "evidence": "The new fields read against the claims map and the proof table; the fixed element beside the original.",
@@ -2676,7 +2678,9 @@
           "name": "Render review",
           "build": "An inspection of each new file at the size it will be seen.",
           "method": [
-            "core/skills/ad-creative/SKILL.md#6-inspect-the-render"
+            "core/skills/ad-creative/SKILL.md#6-inspect-the-render",
+            "core/skills/ad-creative/references/composition-review.md#make-and-challenge-the-hierarchy",
+            "core/skills/ad-creative/references/composition-review.md#learn-from-paired-images-without-copying-them"
           ],
           "check": "At delivery size, does each new asset read clearly, keep the proven element intact and show only the gated claims?",
           "evidence": "The actual file viewed or played at delivery size beside the original.",
